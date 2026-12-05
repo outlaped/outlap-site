@@ -1,0 +1,145 @@
+---
+import Base from "../../layouts/Base.astro";
+import { LANGS, T, type Lang, sessionLabel } from "../../lib/i18n";
+import { allSeries } from "../../lib/data";
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = T[lang];
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const series = Object.fromEntries(allSeries().map((s) => [s.id, { name: s.name, short: s.short }]));
+const labels = Object.fromEntries(
+  ["practice", "practice_ranked", "qualifying", "sprint_qualifying", "sprint", "warmup", "race", "other"].map((k) => [k, sessionLabel(k, null, lang)]),
+);
+const cfg = { series, labels, t: { today: t.today, tomorrow: t.tomorrow, now: t.now, cancelled: t.cancelled, postponed: t.postponed } };
+---
+<Base lang={lang} alt={`${base}${lang === "pt" ? "en" : "pt"}/`}>
+  <section class="hero">
+    <h1>{t.nextDays}</h1>
+    <p class="muted" id="tz">{t.yourTime}</p>
+  </section>
+
+  <div id="agenda" aria-live="polite"></div>
+
+  <div id="empty" class="empty" hidden>
+    <p>{t.noSessions}</p>
+    <p class="muted">{t.noSessionsHint}</p>
+    <a class="button" href={`${base}${lang}/categorias/`}>{t.chooseCategories}</a>
+  </div>
+
+  <section class="series-list">
+    <h2>{t.calendar}</h2>
+    <ul>
+      {allSeries().map((s) => <li><a href={`${base}${lang}/${s.id}/`}>{s.name}</a></li>)}
+    </ul>
+  </section>
+
+  <script is:inline define:vars={{ cfg, base }}>
+    (function () {
+      var DUR = { practice: 60, practice_ranked: 60, qualifying: 60, sprint_qualifying: 45, sprint: 45, warmup: 15, race: 120, other: 60 };
+      var follow = null;
+      try { follow = JSON.parse(localStorage.getItem("outlap.follow") || "null"); } catch (e) {}
+      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      document.getElementById("tz").textContent += " (" + tz.replace(/_/g, " ") + ")";
+
+      fetch(base + "agenda.json").then(function (r) { return r.json(); }).then(render);
+
+      function dayKey(d) { return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+      function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+      function render(rows) {
+        var now = new Date();
+        var start = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        var end = new Date(start.getTime() + 7 * 864e5);
+        var days = [];
+        var byDay = {};
+        rows.forEach(function (r) {
+          if (follow && follow.indexOf(r.s) === -1) return;
+          var d = new Date(r.u);
+          if (d < start || d >= end) return;
+          var k = dayKey(d);
+          if (!byDay[k]) { byDay[k] = []; days.push({ k: k, d: d }); }
+          byDay[k].push(r);
+        });
+        var root = document.getElementById("agenda");
+        if (!days.length) { document.getElementById("empty").hidden = false; return; }
+        var todayK = dayKey(now), tomorrowK = dayKey(new Date(start.getTime() + 864e5));
+        days.forEach(function (day) {
+          var sec = el("section", "day");
+          var head = el("h2", "day-head");
+          var rel = day.k === todayK ? cfg.t.today : day.k === tomorrowK ? cfg.t.tomorrow : null;
+          head.appendChild(el("span", "day-name", rel || window.outlapFmt(day.d, { weekday: "long" })));
+          head.appendChild(el("span", "day-date", window.outlapFmt(day.d, { day: "numeric", month: "short" })));
+          sec.appendChild(head);
+          var list = el("ol", "sessions");
+          var lineDone = day.k !== todayK;
+          byDay[day.k].forEach(function (r) {
+            var s = new Date(r.u), e = new Date(s.getTime() + (DUR[r.t] || 60) * 6e4);
+            var past = e < now, live = s <= now && now < e;
+            if (!lineDone && !past) { list.appendChild(nowLine()); lineDone = true; }
+            var li = el("li", "session" + (past ? " past" : "") + (live ? " live" : ""));
+            var time = el("time", "when", window.outlapFmt(s, { hour: "2-digit", minute: "2-digit" }));
+            time.setAttribute("datetime", r.u);
+            li.appendChild(time);
+            var info = cfg.series[r.s] || { short: r.s, name: r.s };
+            var code = el("a", "code", info.short);
+            code.href = base + document.body.dataset.lang + "/" + r.s + "/";
+            code.title = info.name;
+            li.appendChild(code);
+            var what = el("div", "what");
+            what.appendChild(el("span", "sname", (cfg.labels[r.t] || r.t) + (r.n ? " " + r.n : "")));
+            what.appendChild(el("span", "ename", r.e));
+            li.appendChild(what);
+            if (live) li.appendChild(el("span", "tag now", cfg.t.now));
+            else if (r.st === "cancelled" || r.st === "postponed") li.appendChild(el("span", "tag cancelled", cfg.t[r.st]));
+            list.appendChild(li);
+          });
+          if (!lineDone) list.appendChild(nowLine());
+          sec.appendChild(list);
+          root.appendChild(sec);
+        });
+      }
+      function nowLine() {
+        var li = el("li", "nowline");
+        li.setAttribute("aria-hidden", "true");
+        li.appendChild(el("span", null, window.outlapFmt(new Date(), { hour: "2-digit", minute: "2-digit" })));
+        return li;
+      }
+    })();
+  </script>
+</Base>
+
+<style>
+  .hero { padding: 2.5rem 0 1.5rem; }
+  .hero p { margin: 0.5rem 0 0; }
+  :global(.day) { display: grid; grid-template-columns: 9rem 1fr; gap: 0 1.5rem; padding: 1.25rem 0; border-top: 1px solid var(--line); }
+  :global(.day-head) { display: flex; flex-direction: column; font-size: 1.6rem; text-transform: capitalize; }
+  :global(.day-date) { font-size: 1rem; font-stretch: 100%; font-weight: 400; color: var(--dust); margin-top: 0.3rem; text-transform: none; }
+  :global(.sessions) { list-style: none; margin: 0; padding: 0; }
+  :global(.session) { display: grid; grid-template-columns: 4.6rem 3.4rem 1fr auto; align-items: baseline; gap: 0.75rem; padding: 0.55rem 0; }
+  :global(.session + .session) { border-top: 1px solid var(--line); }
+  :global(.when) { font-stretch: 70%; font-weight: 700; font-size: 1.5rem; line-height: 1; }
+  :global(.code) { font-weight: 700; font-size: 0.8rem; text-decoration: none; color: var(--kerb-text); }
+  :global(.what) { display: flex; flex-direction: column; min-width: 0; }
+  :global(.sname) { font-weight: 600; }
+  :global(.ename) { color: var(--dust); font-size: 0.9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  :global(.session.past) { opacity: 0.5; }
+  :global(.session.live .when) { color: var(--signal); }
+  :global(.nowline) { display: flex; align-items: center; gap: 0.6rem; color: var(--signal); font-size: 0.8rem; font-weight: 700; margin: 0.2rem 0; }
+  :global(.nowline::after) { content: ""; flex: 1; height: 2px; background: var(--signal); }
+  .empty { padding: 2rem 0; border-top: 1px solid var(--line); }
+  .empty p { margin: 0 0 0.4rem; }
+  :global(.button) { display: inline-block; margin-top: 0.75rem; padding: 0.55rem 1rem; border-radius: 6px; background: var(--kerb); color: #fff; text-decoration: none; font-weight: 600; }
+  .series-list { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  .series-list ul { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 0.5rem 1.5rem; }
+  .series-list a { text-decoration: none; }
+  .series-list a:hover { color: var(--kerb-text); }
+  @media (max-width: 40rem) {
+    :global(.day) { grid-template-columns: 1fr; }
+    :global(.day-head) { flex-direction: row; align-items: baseline; gap: 0.6rem; margin-bottom: 0.4rem; }
+    :global(.session) { grid-template-columns: 4rem 2.8rem 1fr; }
+    :global(.session .tag) { grid-column: 3; justify-self: start; }
+  }
+</style>

@@ -1,0 +1,106 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { FAMILY_NAMES, LANGS, T, type Lang } from "../../../lib/i18n";
+import { allSeries } from "../../../lib/data";
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = T[lang];
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const families = new Map<string, ReturnType<typeof allSeries>>();
+for (const s of allSeries()) families.set(s.family, [...(families.get(s.family) ?? []), s]);
+---
+<Base lang={lang} title={t.chooseCategories} alt={`${base}${lang === "pt" ? "en" : "pt"}/categorias/`}>
+  <section class="hero">
+    <h1>{t.chooseCategories}</h1>
+    <p class="muted">{t.saved}</p>
+  </section>
+
+  <form id="follow" class="families">
+    {[...families].map(([fam, list]) => (
+      <fieldset class="family">
+        <legend>
+          <label class="fam-toggle">
+            <input type="checkbox" data-family={fam} />
+            <span>{FAMILY_NAMES[fam]?.[lang] ?? fam}</span>
+          </label>
+        </legend>
+        <ul>
+          {list.map((s) => (
+            <li>
+              <label>
+                <input type="checkbox" name="series" value={s.id} data-member={fam} />
+                <span>{s.name}</span>
+              </label>
+              <a class="muted small" href={`${base}${lang}/${s.id}/`}>{t.seeCalendar}</a>
+            </li>
+          ))}
+        </ul>
+      </fieldset>
+    ))}
+  </form>
+
+  <section class="prefs">
+    <h2>{t.preferences}</h2>
+    <fieldset>
+      <legend>{t.hourFormat}</legend>
+      <label><input type="radio" name="hour" value="24" /> {t.h24}</label>
+      <label><input type="radio" name="hour" value="12" /> {t.h12}</label>
+    </fieldset>
+  </section>
+
+  <script is:inline>
+    (function () {
+      function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } }
+      function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+      var boxes = Array.prototype.slice.call(document.querySelectorAll("input[name=series]"));
+      var fams = Array.prototype.slice.call(document.querySelectorAll("input[data-family]"));
+      var follow = null;
+      try { follow = JSON.parse(get("outlap.follow", "null")); } catch (e) {}
+      boxes.forEach(function (b) { b.checked = !follow || follow.indexOf(b.value) !== -1; });
+      function syncFamilies() {
+        fams.forEach(function (f) {
+          var m = boxes.filter(function (b) { return b.dataset.member === f.dataset.family; });
+          var on = m.filter(function (b) { return b.checked; }).length;
+          f.checked = on === m.length; f.indeterminate = on > 0 && on < m.length;
+        });
+      }
+      function save() {
+        set("outlap.follow", JSON.stringify(boxes.filter(function (b) { return b.checked; }).map(function (b) { return b.value; })));
+      }
+      boxes.forEach(function (b) { b.addEventListener("change", function () { syncFamilies(); save(); }); });
+      fams.forEach(function (f) {
+        f.addEventListener("change", function () {
+          boxes.forEach(function (b) { if (b.dataset.member === f.dataset.family) b.checked = f.checked; });
+          syncFamilies(); save();
+        });
+      });
+      syncFamilies();
+      var hour = get("outlap.hour", "24");
+      document.querySelectorAll("input[name=hour]").forEach(function (r) {
+        r.checked = r.value === hour;
+        r.addEventListener("change", function () { set("outlap.hour", r.value); });
+      });
+    })();
+  </script>
+</Base>
+
+<style>
+  .hero { padding: 2.5rem 0 1.5rem; }
+  .hero p { margin: 0.5rem 0 0; }
+  .families { display: grid; gap: 1.25rem; }
+  fieldset { border: 0; margin: 0; padding: 0; }
+  .family { border-top: 1px solid var(--line); padding-top: 1rem; }
+  legend { padding: 0; }
+  .fam-toggle span { font-stretch: 70%; font-weight: 700; font-size: 1.5rem; }
+  .family ul { list-style: none; margin: 0.75rem 0 0; padding: 0; display: grid; gap: 0.4rem; }
+  .family li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.35rem 0; }
+  label { display: inline-flex; align-items: center; gap: 0.6rem; cursor: pointer; }
+  input[type="checkbox"], input[type="radio"] { width: 1.1rem; height: 1.1rem; accent-color: var(--kerb); margin: 0; }
+  .small { font-size: 0.85rem; }
+  .prefs { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  .prefs fieldset { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+  .prefs legend { color: var(--dust); margin-bottom: 0.5rem; width: 100%; }
+</style>

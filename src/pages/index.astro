@@ -1,0 +1,17 @@
+---
+// Raiz: manda para PT ou EN conforme o idioma do navegador.
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Outlap</title>
+    <meta http-equiv="refresh" content={`0; url=${base}en/`} />
+    <script is:inline define:vars={{ base }}>
+      var l = (navigator.languages || [navigator.language || "en"]).join(",").toLowerCase();
+      location.replace(base + (/(^|,)pt/.test(l) ? "pt/" : "en/"));
+    </script>
+  </head>
+  <body><a href={`${base}pt/`}>Português</a> · <a href={`${base}en/`}>English</a></body>
+</html>

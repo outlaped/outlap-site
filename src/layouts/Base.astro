@@ -1,0 +1,100 @@
+---
+import "@fontsource-variable/archivo/wdth.css";
+import { T, type Lang } from "../lib/i18n";
+
+interface Props { lang: Lang; title?: string; alt: string }
+const { lang, title, alt } = Astro.props;
+const t = T[lang];
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const other: Lang = lang === "pt" ? "en" : "pt";
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang={lang === "pt" ? "pt-BR" : "en"}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>{title ? `${title} | Outlap` : `Outlap: ${t.title}`}</title>
+    <meta name="description" content={t.title} />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <link rel="alternate" hreflang={other} href={alt} />
+  </head>
+  <body data-base={base} data-lang={lang}>
+    <div class="kerb" aria-hidden="true"></div>
+    <header class="top">
+      <a class="mark" href={`${base}${lang}/`} aria-label="Outlap">outlap</a>
+      <nav>
+        <a href={`${base}${lang}/categorias/`} aria-current={path.includes("/categorias/") ? "page" : undefined}>{t.categories}</a>
+        <a href={alt} hreflang={other} lang={other}>{t.language}</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="foot">
+      <p>{t.dataNote}</p>
+    </footer>
+    <script is:inline>
+      // Converte todo <time data-utc> para o fuso e formato deste aparelho.
+      (function () {
+        var lang = document.body.dataset.lang === "pt" ? "pt-BR" : "en";
+        var h12 = false;
+        try { h12 = localStorage.getItem("outlap.hour") === "12"; } catch (e) {}
+        window.outlapFmt = function (d, opts) {
+          return new Intl.DateTimeFormat(lang, Object.assign({ hour12: h12 }, opts)).format(d);
+        };
+        document.querySelectorAll("time[data-utc]").forEach(function (el) {
+          var d = new Date(el.dataset.utc);
+          var mode = el.dataset.fmt || "datetime";
+          var o = mode === "time" ? { hour: "2-digit", minute: "2-digit" }
+                : mode === "day" ? { weekday: "short", day: "numeric", month: "short" }
+                : { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" };
+          el.textContent = window.outlapFmt(d, o);
+        });
+      })();
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --asphalt: #121214; --track: #1b1b1f; --line: #2c2c31; --chalk: #f2f2f3; --dust: #a2a2aa;
+    --kerb: #d7263d; --kerb-text: #ff7a8a; --signal: #f5c518; --signal-bg: #3a3410;
+    --wide: 100; --narrow: 70;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --asphalt: #ffffff; --track: #f4f4f6; --line: #e4e4e8; --chalk: #1a1a1c; --dust: #5f5f68;
+      --kerb: #c8102e; --kerb-text: #a30d25; --signal: #8a6a00; --signal-bg: #fff1b8;
+      color-scheme: light;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--asphalt); color: var(--chalk);
+    font-family: "Archivo Variable", system-ui, sans-serif; font-size: 1rem; line-height: 1.55;
+    font-variant-numeric: tabular-nums;
+  }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, label:focus-within { outline: 2px solid var(--signal); outline-offset: 3px; }
+  .kerb { height: 6px; background: repeating-linear-gradient(90deg, var(--kerb) 0 22px, #f4f4f5 22px 44px); }
+  .top, main, .foot { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
+  .top { display: flex; align-items: baseline; justify-content: space-between; padding-top: 1.1rem; padding-bottom: 1.1rem; gap: 1rem; }
+  .mark { font-stretch: 62%; font-weight: 800; font-size: 1.7rem; letter-spacing: -0.01em; text-decoration: none; line-height: 1; }
+  .top nav { display: flex; gap: 1.25rem; font-size: 0.95rem; }
+  .top nav a { text-decoration: none; color: var(--dust); }
+  .top nav a:hover, .top nav a[aria-current] { color: var(--chalk); }
+  h1, h2, h3 { font-stretch: 70%; font-weight: 700; line-height: 1.05; letter-spacing: -0.005em; margin: 0; }
+  h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); }
+  h2 { font-size: 1.75rem; }
+  h3 { font-size: 1.25rem; }
+  .muted { color: var(--dust); }
+  .foot { padding-top: 3rem; padding-bottom: 2.5rem; color: var(--dust); font-size: 0.85rem; }
+  .tag { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 0.05rem 0.45rem; border-radius: 4px; background: var(--track); color: var(--dust); white-space: nowrap; }
+  .tag.cancelled { background: transparent; color: var(--kerb-text); outline: 1px solid var(--kerb); }
+  .tag.now { background: var(--signal-bg); color: var(--signal); }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>

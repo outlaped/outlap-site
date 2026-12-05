@@ -1,0 +1,209 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { LANGS, T, type Lang, sessionLabel } from "../../../lib/i18n";
+import { allSeries, calendar, competitors, currentSeason, results, standings } from "../../../lib/data";
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => allSeries().map((s) => ({ params: { lang, series: s.id }, props: { info: s } })));
+}
+const { info } = Astro.props;
+const lang = Astro.params.lang as Lang;
+const t = T[lang];
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const season = currentSeason(info);
+const events = calendar(info.id, season);
+const res = results(info.id, season);
+const stands = standings(info.id, season);
+const people = competitors(info.id, season);
+const full = info.coverage === "full";
+const nameOf = (id: string) => people[id]?.name ?? id;
+
+// Próximo evento (o primeiro não encerrado) abre expandido no calendário.
+const next = events.find((e) => e.status !== "finished" && e.status !== "cancelled");
+
+// Último resultado de corrida.
+const raceKeys = events.flatMap((e) => e.sessions.filter((s) => s.type === "race" && res[s.key]).map((s) => ({ e, s })));
+const last = raceKeys.at(-1);
+const lastRows = last ? res[last.s.key].rows.slice(0, 10) : [];
+
+// Matriz pilotos × etapas (corrida + sprint), na ordem da classificação.
+const drivers = stands.find((s) => s.kind === "drivers");
+const teams = stands.find((s) => s.kind === "teams");
+const rounds = events.filter((e) => e.round && e.counts_for_championship);
+const perRound = new Map<string, Map<number, number>>();
+for (const e of rounds) {
+  for (const s of e.sessions) {
+    const r = res[s.key];
+    if (!r || (s.type !== "race" && s.type !== "sprint")) continue;
+    for (const row of r.rows) for (const c of row.competitors) {
+      const m = perRound.get(c) ?? new Map();
+      m.set(e.round!, (m.get(e.round!) ?? 0) + row.points);
+      perRound.set(c, m);
+    }
+  }
+}
+const playedRounds = rounds.filter((e) => e.sessions.some((s) => res[s.key]));
+const standingsNote = info.family === "nascar" ? t.nascarNote : drivers?.source === "official" ? t.officialStandings : t.calculatedStandings;
+const fmtPts = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(1));
+const icsUrl = new URL(`${base}ics/${info.id}.ics`, Astro.site).href;
+---
+<Base lang={lang} title={info.name} alt={`${base}${lang === "pt" ? "en" : "pt"}/${info.id}/`}>
+  <section class="hero">
+    <h1>{info.name}</h1>
+    <p class="muted">{t.season} {season}</p>
+    <p class="subscribe">
+      <a class="button" href={icsUrl.replace(/^https?:/, "webcal:")}>{t.subscribe}</a>
+      <span class="muted small">{t.subscribeHint}</span>
+    </p>
+  </section>
+
+  {!full && <p class="note">{t.calendarOnly}</p>}
+
+  {full && last && (
+    <section class="block">
+      <h2>{t.results}</h2>
+      <p class="muted">{last.e.name} · <time data-utc={last.s.start_utc} data-fmt="day">{last.s.start_utc?.slice(0, 10)}</time>
+        {res[last.s.key].status === "provisional" && <span class="tag">{t.provisional}</span>}</p>
+      <table class="results">
+        <thead><tr><th scope="col">{t.pos}</th><th scope="col">{t.driver}</th><th scope="col" class="hide-sm">{t.team}</th><th scope="col" class="num">{t.points}</th></tr></thead>
+        <tbody>
+          {lastRows.map((r) => (
+            <tr><td>{r.position_text}</td><td>{r.competitors.map(nameOf).join(" / ")}</td><td class="hide-sm muted">{r.team}</td><td class="num">{fmtPts(r.points)}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  )}
+
+  {full && drivers && (
+    <section class="block">
+      <h2>{t.standings}</h2>
+      <p class="muted small">{standingsNote} {drivers.after_round && `(${t.afterRound} ${drivers.after_round})`}</p>
+
+      <h3 class="sub">{t.drivers}</h3>
+      <!-- Desktop: matriz pilotos × etapas -->
+      <div class="matrix-wrap">
+        <table class="matrix">
+          <thead>
+            <tr>
+              <th scope="col" class="stick">{t.driver}</th>
+              <th scope="col" class="num total">{t.points}</th>
+              {playedRounds.map((e) => <th scope="col" class="num" title={e.name}>{e.round}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {drivers.rows.map((r) => (
+              <tr>
+                <th scope="row" class="stick"><span class="p">{r.position}</span> {r.name}<span class="team muted">{r.team}</span></th>
+                <td class="num total">{fmtPts(r.points)}</td>
+                {playedRounds.map((e) => {
+                  const v = perRound.get(r.competitor)?.get(e.round!);
+                  return <td class={`num${v ? "" : " zero"}`}>{v ? fmtPts(v) : "–"}</td>;
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <!-- Celular: lista -->
+      <ol class="stand-list">
+        {drivers.rows.map((r) => (
+          <li><span class="p">{r.position}</span><span class="who">{r.name}<span class="muted">{r.team}</span></span><span class="pts">{fmtPts(r.points)}</span></li>
+        ))}
+      </ol>
+
+      {teams && (
+        <>
+          <h3 class="sub">{t.teams}</h3>
+          <ol class="stand-list always">
+            {teams.rows.map((r) => (
+              <li><span class="p">{r.position}</span><span class="who">{r.name}</span><span class="pts">{fmtPts(r.points)}</span></li>
+            ))}
+          </ol>
+        </>
+      )}
+    </section>
+  )}
+
+  <section class="block">
+    <h2>{t.calendar}</h2>
+    <ol class="events">
+      {events.map((e) => (
+        <li class={`event ${e.status}`}>
+          <details open={e === next}>
+            <summary>
+              <span class="round">{e.round ?? ""}</span>
+              <span class="ename">{e.name}<span class="muted">{[e.circuit, e.country].filter(Boolean).join(", ")}</span></span>
+              <span class="estat">
+                {!e.counts_for_championship && <span class="tag">{t.nonChampionship}</span>}
+                {e.status === "cancelled" && <span class="tag cancelled">{t.cancelled}</span>}
+                {e.status === "postponed" && <span class="tag cancelled">{t.postponed}</span>}
+                {e.status === "finished" && <span class="muted small">{t.finished}</span>}
+              </span>
+            </summary>
+            <ul class="sess">
+              {e.sessions.map((s) => (
+                <li>
+                  <span>{sessionLabel(s.type, s.number, lang)}</span>
+                  {s.start_utc ? <time data-utc={s.start_utc}>{s.start_utc.replace("T", " ").slice(0, 16)} UTC</time> : <span class="muted">—</span>}
+                </li>
+              ))}
+            </ul>
+          </details>
+        </li>
+      ))}
+    </ol>
+  </section>
+</Base>
+
+<style>
+  .hero { padding: 2.5rem 0 1rem; }
+  .hero p { margin: 0.4rem 0 0; }
+  .subscribe { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin-top: 1.2rem !important; }
+  .subscribe .button { margin: 0; }
+  .button { display: inline-block; padding: 0.5rem 0.95rem; border-radius: 6px; background: var(--kerb); color: #fff; text-decoration: none; font-weight: 600; }
+  .small { font-size: 0.85rem; }
+  .note { padding: 0.9rem 1rem; background: var(--track); border-radius: 6px; }
+  .block { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  .block > p { margin: 0.4rem 0 1rem; }
+  .sub { margin: 1.5rem 0 0.6rem; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--line); font-weight: 400; }
+  thead th { color: var(--dust); font-size: 0.8rem; font-weight: 600; }
+  .num { text-align: right; }
+  .results td:first-child { font-stretch: 70%; font-weight: 700; font-size: 1.15rem; width: 3rem; }
+  .matrix-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
+  .matrix { font-size: 0.85rem; }
+  .matrix th, .matrix td { white-space: nowrap; padding: 0.35rem 0.45rem; }
+  .matrix .stick { position: sticky; left: 0; background: var(--asphalt); z-index: 1; min-width: 13rem; }
+  .matrix .p { display: inline-block; width: 1.6rem; color: var(--dust); }
+  .matrix .team { display: block; margin-left: 1.6rem; font-size: 0.75rem; }
+  .matrix .total { font-weight: 700; }
+  .matrix .zero { color: var(--line); }
+  .matrix tbody tr:hover td, .matrix tbody tr:hover th { background: var(--track); }
+  .stand-list { list-style: none; padding: 0; margin: 0; display: none; }
+  .stand-list.always { display: block; }
+  .stand-list li { display: grid; grid-template-columns: 2rem 1fr auto; align-items: baseline; gap: 0.5rem; padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
+  .stand-list .p { font-stretch: 70%; font-weight: 700; font-size: 1.15rem; color: var(--dust); }
+  .stand-list .who span { display: block; font-size: 0.85rem; }
+  .stand-list .pts { font-stretch: 70%; font-weight: 700; font-size: 1.25rem; }
+  .events { list-style: none; padding: 0; margin: 1rem 0 0; }
+  .event { border-bottom: 1px solid var(--line); }
+  .event.finished summary { opacity: 0.6; }
+  summary { display: grid; grid-template-columns: 2.5rem 1fr auto; gap: 0.75rem; align-items: baseline; padding: 0.7rem 0; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  details[open] summary { opacity: 1; }
+  .round { font-stretch: 70%; font-weight: 700; font-size: 1.35rem; color: var(--kerb-text); }
+  summary .ename { font-weight: 600; }
+  summary .ename span { display: block; font-weight: 400; font-size: 0.85rem; }
+  .estat { display: flex; gap: 0.4rem; }
+  .sess { list-style: none; padding: 0 0 0.9rem 3.25rem; margin: 0; display: grid; gap: 0.25rem; }
+  .sess li { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.92rem; }
+  .sess time { color: var(--dust); text-transform: capitalize; }
+  @media (max-width: 40rem) {
+    .matrix-wrap { display: none; }
+    .stand-list { display: block; }
+    .hide-sm { display: none; }
+    .sess { padding-left: 0; }
+  }
+</style>
