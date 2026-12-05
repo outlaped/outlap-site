@@ -17,7 +17,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-03-06T01:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -26,7 +26,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-03-06T05:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -35,7 +35,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-03-07T01:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -58,7 +58,7 @@
       }
     ],
     "start_date": "2026-03-06",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Shanghai International Circuit",
@@ -78,7 +78,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-03-13T03:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -87,7 +87,7 @@
         "name": "Sprint Qualifying",
         "number": null,
         "start_utc": "2026-03-13T07:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "sprint_qualifying"
       },
       {
@@ -119,7 +119,7 @@
       }
     ],
     "start_date": "2026-03-13",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Suzuka Circuit",
@@ -139,7 +139,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-03-27T02:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -148,7 +148,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-03-27T06:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -157,7 +157,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-03-28T02:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -180,7 +180,7 @@
       }
     ],
     "start_date": "2026-03-27",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Miami International Autodrome",
@@ -200,7 +200,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-05-01T16:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -209,7 +209,7 @@
         "name": "Sprint Qualifying",
         "number": null,
         "start_utc": "2026-05-01T20:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "sprint_qualifying"
       },
       {
@@ -241,7 +241,7 @@
       }
     ],
     "start_date": "2026-05-01",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Circuit Gilles Villeneuve",
@@ -261,7 +261,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-05-22T16:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -270,7 +270,7 @@
         "name": "Sprint Qualifying",
         "number": null,
         "start_utc": "2026-05-22T20:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "sprint_qualifying"
       },
       {
@@ -302,7 +302,7 @@
       }
     ],
     "start_date": "2026-05-22",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Circuit de Monaco",
@@ -322,7 +322,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-06-05T11:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -331,7 +331,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-06-05T15:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -340,7 +340,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-06-06T10:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -363,7 +363,7 @@
       }
     ],
     "start_date": "2026-06-05",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Circuit de Barcelona-Catalunya",
@@ -383,7 +383,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-06-12T11:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -392,7 +392,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-06-12T15:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -401,7 +401,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-06-13T10:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -424,7 +424,7 @@
       }
     ],
     "start_date": "2026-06-12",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Red Bull Ring",
@@ -444,7 +444,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-06-26T11:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -453,7 +453,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-06-26T15:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -462,7 +462,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-06-27T10:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -485,7 +485,7 @@
       }
     ],
     "start_date": "2026-06-26",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Silverstone Circuit",
@@ -505,7 +505,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-07-03T11:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -514,7 +514,7 @@
         "name": "Sprint Qualifying",
         "number": null,
         "start_utc": "2026-07-03T15:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "sprint_qualifying"
       },
       {
@@ -546,7 +546,7 @@
       }
     ],
     "start_date": "2026-07-03",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Circuit de Spa-Francorchamps",
@@ -566,7 +566,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-07-17T11:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -575,7 +575,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-07-17T15:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -584,7 +584,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-07-18T10:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -607,7 +607,7 @@
       }
     ],
     "start_date": "2026-07-17",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Hungaroring",
@@ -627,7 +627,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-07-24T11:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -636,7 +636,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-07-24T15:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -645,7 +645,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-07-25T10:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -668,7 +668,7 @@
       }
     ],
     "start_date": "2026-07-24",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Circuit Park Zandvoort",
@@ -688,7 +688,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-08-21T10:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -697,7 +697,7 @@
         "name": "Sprint Qualifying",
         "number": null,
         "start_utc": "2026-08-21T14:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "sprint_qualifying"
       },
       {
@@ -729,7 +729,7 @@
       }
     ],
     "start_date": "2026-08-21",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Autodromo Nazionale di Monza",
@@ -749,7 +749,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-09-04T10:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -758,7 +758,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-09-04T14:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -767,7 +767,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-09-05T10:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -790,7 +790,7 @@
       }
     ],
     "start_date": "2026-09-04",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Madring",
@@ -810,7 +810,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-09-11T11:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -819,7 +819,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-09-11T15:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -828,7 +828,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-09-12T10:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -851,7 +851,7 @@
       }
     ],
     "start_date": "2026-09-11",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Baku City Circuit",
@@ -871,7 +871,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-09-24T08:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -880,7 +880,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-09-24T12:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -889,7 +889,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-09-25T08:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -912,7 +912,7 @@
       }
     ],
     "start_date": "2026-09-24",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Sepang International Circuit",
@@ -932,7 +932,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-10-02T04:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -941,7 +941,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-10-02T08:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -950,7 +950,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-10-03T04:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -973,7 +973,7 @@
       }
     ],
     "start_date": "2026-10-02",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Marina Bay Street Circuit",
@@ -993,7 +993,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-10-09T08:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1002,7 +1002,7 @@
         "name": "Sprint Qualifying",
         "number": null,
         "start_utc": "2026-10-09T12:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "sprint_qualifying"
       },
       {
@@ -1034,7 +1034,7 @@
       }
     ],
     "start_date": "2026-10-09",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Circuit of the Americas",
@@ -1054,7 +1054,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-10-23T17:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1063,7 +1063,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-10-23T21:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1072,7 +1072,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-10-24T17:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1095,7 +1095,7 @@
       }
     ],
     "start_date": "2026-10-23",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Autódromo Hermanos Rodríguez",
@@ -1115,7 +1115,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-10-30T18:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1124,7 +1124,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-10-30T22:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1133,7 +1133,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-10-31T17:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1156,7 +1156,7 @@
       }
     ],
     "start_date": "2026-10-30",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Autódromo José Carlos Pace",
@@ -1176,7 +1176,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-11-06T15:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1185,7 +1185,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-11-06T19:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1194,7 +1194,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-11-07T14:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1217,7 +1217,7 @@
       }
     ],
     "start_date": "2026-11-06",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Las Vegas Strip Street Circuit",
@@ -1237,7 +1237,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-11-20T00:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1246,7 +1246,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-11-20T04:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1255,7 +1255,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-11-21T00:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1278,7 +1278,7 @@
       }
     ],
     "start_date": "2026-11-20",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Lusail International Circuit",
@@ -1298,7 +1298,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-11-27T13:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1307,7 +1307,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-11-27T17:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1316,7 +1316,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-11-28T14:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1339,7 +1339,7 @@
       }
     ],
     "start_date": "2026-11-27",
-    "status": "scheduled"
+    "status": "finished"
   },
   {
     "circuit": "Yas Marina Circuit",
