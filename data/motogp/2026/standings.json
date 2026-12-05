@@ -1,0 +1,396 @@
+[
+  {
+    "after_round": 22,
+    "kind": "drivers",
+    "rows": [
+      {
+        "competitor": "person:marc-marquez",
+        "name": "Marc Marquez",
+        "points": 459.0,
+        "position": 1,
+        "team": "Ducati Lenovo Team",
+        "wins": 7
+      },
+      {
+        "competitor": "person:marco-bezzecchi",
+        "name": "Marco Bezzecchi",
+        "points": 419.0,
+        "position": 2,
+        "team": "Aprilia Racing",
+        "wins": 7
+      },
+      {
+        "competitor": "person:jorge-martin",
+        "name": "Jorge Martin",
+        "points": 416.0,
+        "position": 3,
+        "team": "Aprilia Racing",
+        "wins": 1
+      },
+      {
+        "competitor": "person:pedro-acosta",
+        "name": "Pedro Acosta",
+        "points": 334.0,
+        "position": 4,
+        "team": "Red Bull KTM Factory Racing",
+        "wins": 2
+      },
+      {
+        "competitor": "person:ai-ogura",
+        "name": "Ai Ogura",
+        "points": 325.0,
+        "position": 5,
+        "team": "SuperFile Trackhouse MotoGP Team",
+        "wins": 1
+      },
+      {
+        "competitor": "person:fabio-di-giannantonio",
+        "name": "Fabio Di Giannantonio",
+        "points": 310.0,
+        "position": 6,
+        "team": "Pertamina Enduro VR46 Racing Team",
+        "wins": 1
+      },
+      {
+        "competitor": "person:raul-fernandez",
+        "name": "Raul Fernandez",
+        "points": 308.0,
+        "position": 7,
+        "team": "SuperFile Trackhouse MotoGP Team",
+        "wins": 2
+      },
+      {
+        "competitor": "person:alex-marquez",
+        "name": "Alex Marquez",
+        "points": 208.0,
+        "position": 8,
+        "team": "BK8 Gresini Racing MotoGP",
+        "wins": 1
+      },
+      {
+        "competitor": "person:francesco-bagnaia",
+        "name": "Francesco Bagnaia",
+        "points": 173.0,
+        "position": 9,
+        "team": "Ducati Lenovo Team",
+        "wins": 0
+      },
+      {
+        "competitor": "person:enea-bastianini",
+        "name": "Enea Bastianini",
+        "points": 167.0,
+        "position": 10,
+        "team": "Red Bull KTM Tech3",
+        "wins": 0
+      },
+      {
+        "competitor": "person:fermin-aldeguer",
+        "name": "Fermin Aldeguer",
+        "points": 148.0,
+        "position": 11,
+        "team": "BK8 Gresini Racing MotoGP",
+        "wins": 0
+      },
+      {
+        "competitor": "person:brad-binder",
+        "name": "Brad Binder",
+        "points": 129.0,
+        "position": 12,
+        "team": "Red Bull KTM Factory Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:luca-marini",
+        "name": "Luca Marini",
+        "points": 125.0,
+        "position": 13,
+        "team": "Honda HRC Castrol",
+        "wins": 0
+      },
+      {
+        "competitor": "person:fabio-quartararo",
+        "name": "Fabio Quartararo",
+        "points": 87.0,
+        "position": 14,
+        "team": "Monster Energy Yamaha MotoGP Team",
+        "wins": 0
+      },
+      {
+        "competitor": "person:diogo-moreira",
+        "name": "Diogo Moreira",
+        "points": 82.0,
+        "position": 15,
+        "team": "Pro Honda LCR",
+        "wins": 0
+      },
+      {
+        "competitor": "person:franco-morbidelli",
+        "name": "Franco Morbidelli",
+        "points": 71.0,
+        "position": 16,
+        "team": "Pertamina Enduro VR46 Racing Team",
+        "wins": 0
+      },
+      {
+        "competitor": "person:johann-zarco",
+        "name": "Johann Zarco",
+        "points": 66.0,
+        "position": 17,
+        "team": "Castrol Honda LCR",
+        "wins": 0
+      },
+      {
+        "competitor": "person:joan-mir",
+        "name": "Joan Mir",
+        "points": 39.0,
+        "position": 18,
+        "team": "Honda HRC Castrol",
+        "wins": 0
+      },
+      {
+        "competitor": "person:jack-miller",
+        "name": "Jack Miller",
+        "points": 34.0,
+        "position": 19,
+        "team": "Prima Pramac Yamaha MotoGP",
+        "wins": 0
+      },
+      {
+        "competitor": "person:alex-rins",
+        "name": "Alex Rins",
+        "points": 31.0,
+        "position": 20,
+        "team": "Monster Energy Yamaha MotoGP Team",
+        "wins": 0
+      },
+      {
+        "competitor": "person:iker-lecuona",
+        "name": "Iker Lecuona",
+        "points": 25.0,
+        "position": 21,
+        "team": "Ducati Lenovo Team",
+        "wins": 0
+      },
+      {
+        "competitor": "person:toprak-razgatlioglu",
+        "name": "Toprak Razgatlioglu",
+        "points": 18.0,
+        "position": 22,
+        "team": "Prima Pramac Yamaha MotoGP",
+        "wins": 0
+      },
+      {
+        "competitor": "person:maverick-vinales",
+        "name": "Maverick Viñales",
+        "points": 17.0,
+        "position": 23,
+        "team": "Red Bull KTM Tech3",
+        "wins": 0
+      },
+      {
+        "competitor": "person:pol-espargaro",
+        "name": "Pol Espargaro",
+        "points": 11.0,
+        "position": 24,
+        "team": "Red Bull KTM Tech3",
+        "wins": 0
+      },
+      {
+        "competitor": "person:augusto-fernandez",
+        "name": "Augusto Fernandez",
+        "points": 6.0,
+        "position": 25,
+        "team": "Prima Pramac Yamaha MotoGP",
+        "wins": 0
+      },
+      {
+        "competitor": "person:takaaki-nakagami",
+        "name": "Takaaki Nakagami",
+        "points": 3.0,
+        "position": 26,
+        "team": "Honda HRC Castrol",
+        "wins": 0
+      },
+      {
+        "competitor": "person:somkiat-chantra",
+        "name": "Somkiat Chantra",
+        "points": 3.0,
+        "position": 27,
+        "team": "Honda HRC Castrol",
+        "wins": 0
+      },
+      {
+        "competitor": "person:jake-dixon",
+        "name": "Jake Dixon",
+        "points": 2.0,
+        "position": 28,
+        "team": "Honda HRC Castrol",
+        "wins": 0
+      },
+      {
+        "competitor": "person:cal-crutchlow",
+        "name": "Cal Crutchlow",
+        "points": 0.0,
+        "position": 29,
+        "team": "Castrol Honda LCR",
+        "wins": 0
+      },
+      {
+        "competitor": "person:jonas-folger",
+        "name": "Jonas Folger",
+        "points": 0.0,
+        "position": 30,
+        "team": "Red Bull KTM Tech3",
+        "wins": 0
+      },
+      {
+        "competitor": "person:lorenzo-savadori",
+        "name": "Lorenzo Savadori",
+        "points": 0.0,
+        "position": 31,
+        "team": "SuperFile Trackhouse MotoGP Team",
+        "wins": 0
+      },
+      {
+        "competitor": "person:michele-pirro",
+        "name": "Michele Pirro",
+        "points": 0.0,
+        "position": 32,
+        "team": "BK8 Gresini Racing MotoGP",
+        "wins": 0
+      },
+      {
+        "competitor": "person:aleix-espargaro",
+        "name": "Aleix Espargaro",
+        "points": 0.0,
+        "position": 33,
+        "team": "Honda HRC Castrol",
+        "wins": 0
+      }
+    ],
+    "season": "2026",
+    "series": "motogp",
+    "source": "calculated"
+  },
+  {
+    "after_round": 22,
+    "kind": "teams",
+    "rows": [
+      {
+        "competitor": "team:aprilia-racing",
+        "name": "Aprilia Racing",
+        "points": 835.0,
+        "position": 1,
+        "team": null,
+        "wins": 8
+      },
+      {
+        "competitor": "team:ducati-lenovo-team",
+        "name": "Ducati Lenovo Team",
+        "points": 639.0,
+        "position": 2,
+        "team": null,
+        "wins": 7
+      },
+      {
+        "competitor": "team:red-bull-ktm-factory-racing",
+        "name": "Red Bull KTM Factory Racing",
+        "points": 463.0,
+        "position": 3,
+        "team": null,
+        "wins": 2
+      },
+      {
+        "competitor": "team:superfile-trackhouse-motogp-team",
+        "name": "SuperFile Trackhouse MotoGP Team",
+        "points": 454.0,
+        "position": 4,
+        "team": null,
+        "wins": 3
+      },
+      {
+        "competitor": "team:pertamina-enduro-vr46-racing-team",
+        "name": "Pertamina Enduro VR46 Racing Team",
+        "points": 381.0,
+        "position": 5,
+        "team": null,
+        "wins": 1
+      },
+      {
+        "competitor": "team:bk8-gresini-racing-motogp",
+        "name": "BK8 Gresini Racing MotoGP",
+        "points": 374.0,
+        "position": 6,
+        "team": null,
+        "wins": 1
+      },
+      {
+        "competitor": "team:red-bull-ktm-tech3",
+        "name": "Red Bull KTM Tech3",
+        "points": 195.0,
+        "position": 7,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:trackhouse-motogp-team",
+        "name": "Trackhouse MotoGP Team",
+        "points": 179.0,
+        "position": 8,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:honda-hrc-castrol",
+        "name": "Honda HRC Castrol",
+        "points": 172.0,
+        "position": 9,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:monster-energy-yamaha-motogp-team",
+        "name": "Monster Energy Yamaha MotoGP Team",
+        "points": 118.0,
+        "position": 10,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:pro-honda-lcr",
+        "name": "Pro Honda LCR",
+        "points": 82.0,
+        "position": 11,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:castrol-honda-lcr",
+        "name": "Castrol Honda LCR",
+        "points": 66.0,
+        "position": 12,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:prima-pramac-yamaha-motogp",
+        "name": "Prima Pramac Yamaha MotoGP",
+        "points": 52.0,
+        "position": 13,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:yamaha-factory-racing",
+        "name": "Yamaha Factory Racing",
+        "points": 6.0,
+        "position": 14,
+        "team": null,
+        "wins": 0
+      }
+    ],
+    "season": "2026",
+    "series": "motogp",
+    "source": "calculated"
+  }
+]

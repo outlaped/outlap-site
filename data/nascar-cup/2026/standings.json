@@ -1,0 +1,636 @@
+[
+  {
+    "after_round": 36,
+    "kind": "drivers",
+    "rows": [
+      {
+        "competitor": "person:denny-hamlin",
+        "name": "Denny Hamlin",
+        "points": 1371.0,
+        "position": 1,
+        "team": "Joe Gibbs Racing",
+        "wins": 4
+      },
+      {
+        "competitor": "person:ryan-blaney",
+        "name": "Ryan Blaney",
+        "points": 1261.0,
+        "position": 2,
+        "team": "Team Penske",
+        "wins": 4
+      },
+      {
+        "competitor": "person:tyler-reddick",
+        "name": "Tyler Reddick",
+        "points": 1226.0,
+        "position": 3,
+        "team": "23XI Racing",
+        "wins": 6
+      },
+      {
+        "competitor": "person:kyle-larson",
+        "name": "Kyle Larson",
+        "points": 1172.0,
+        "position": 4,
+        "team": "Hendrick Motorsports",
+        "wins": 3
+      },
+      {
+        "competitor": "person:ty-gibbs",
+        "name": "Ty Gibbs",
+        "points": 1165.0,
+        "position": 5,
+        "team": "Joe Gibbs Racing",
+        "wins": 2
+      },
+      {
+        "competitor": "person:christopher-bell",
+        "name": "Christopher Bell",
+        "points": 1154.0,
+        "position": 6,
+        "team": "Joe Gibbs Racing",
+        "wins": 1
+      },
+      {
+        "competitor": "person:chase-briscoe",
+        "name": "Chase Briscoe",
+        "points": 1092.0,
+        "position": 7,
+        "team": "Joe Gibbs Racing",
+        "wins": 3
+      },
+      {
+        "competitor": "person:joey-logano",
+        "name": "Joey Logano",
+        "points": 1050.0,
+        "position": 8,
+        "team": "Team Penske",
+        "wins": 3
+      },
+      {
+        "competitor": "person:william-byron",
+        "name": "William Byron",
+        "points": 995.0,
+        "position": 9,
+        "team": "Hendrick Motorsports",
+        "wins": 1
+      },
+      {
+        "competitor": "person:chase-elliott",
+        "name": "Chase Elliott",
+        "points": 960.0,
+        "position": 10,
+        "team": "Hendrick Motorsports",
+        "wins": 2
+      },
+      {
+        "competitor": "person:bubba-wallace",
+        "name": "Bubba Wallace",
+        "points": 934.0,
+        "position": 11,
+        "team": "23XI Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:austin-cindric",
+        "name": "Austin Cindric",
+        "points": 932.0,
+        "position": 12,
+        "team": "Team Penske",
+        "wins": 0
+      },
+      {
+        "competitor": "person:carson-hocevar",
+        "name": "Carson Hocevar",
+        "points": 903.0,
+        "position": 13,
+        "team": "Spire Motorsports",
+        "wins": 1
+      },
+      {
+        "competitor": "person:daniel-suarez",
+        "name": "Daniel Suárez",
+        "points": 890.0,
+        "position": 14,
+        "team": "Spire Motorsports",
+        "wins": 1
+      },
+      {
+        "competitor": "person:ryan-preece",
+        "name": "Ryan Preece",
+        "points": 871.0,
+        "position": 15,
+        "team": "RFK Racing",
+        "wins": 1
+      },
+      {
+        "competitor": "person:chris-buescher",
+        "name": "Chris Buescher",
+        "points": 859.0,
+        "position": 16,
+        "team": "RFK Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:shane-van-gisbergen",
+        "name": "Shane Van Gisbergen",
+        "points": 769.0,
+        "position": 17,
+        "team": "Trackhouse Racing",
+        "wins": 2
+      },
+      {
+        "competitor": "person:ross-chastain",
+        "name": "Ross Chastain",
+        "points": 752.0,
+        "position": 18,
+        "team": "Trackhouse Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:brad-keselowski",
+        "name": "Brad Keselowski",
+        "points": 716.0,
+        "position": 19,
+        "team": "RFK Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:michael-mcdowell",
+        "name": "Michael McDowell",
+        "points": 684.0,
+        "position": 20,
+        "team": "Spire Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:josh-berry",
+        "name": "Josh Berry",
+        "points": 671.0,
+        "position": 21,
+        "team": "Wood Brothers Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:todd-gilliland",
+        "name": "Todd Gilliland",
+        "points": 653.0,
+        "position": 22,
+        "team": "Front Row Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:erik-jones",
+        "name": "Erik Jones",
+        "points": 643.0,
+        "position": 23,
+        "team": "Legacy Motor Club",
+        "wins": 0
+      },
+      {
+        "competitor": "person:aj-allmendinger",
+        "name": "AJ Allmendinger",
+        "points": 606.0,
+        "position": 24,
+        "team": "Kaulig Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:austin-dillon",
+        "name": "Austin Dillon",
+        "points": 599.0,
+        "position": 25,
+        "team": "Richard Childress Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:alex-bowman",
+        "name": "Alex Bowman",
+        "points": 593.0,
+        "position": 26,
+        "team": "Hendrick Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:zane-smith",
+        "name": "Zane Smith",
+        "points": 584.0,
+        "position": 27,
+        "team": "Front Row Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:ricky-stenhouse-jr",
+        "name": "Ricky Stenhouse Jr",
+        "points": 523.0,
+        "position": 28,
+        "team": "HYAK Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:john-h-nemechek",
+        "name": "John H. Nemechek",
+        "points": 511.0,
+        "position": 29,
+        "team": "Legacy Motor Club",
+        "wins": 0
+      },
+      {
+        "competitor": "person:riley-herbst",
+        "name": "Riley Herbst",
+        "points": 495.0,
+        "position": 30,
+        "team": "23XI Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:noah-gragson",
+        "name": "Noah Gragson",
+        "points": 486.0,
+        "position": 31,
+        "team": "Front Row Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:cole-custer",
+        "name": "Cole Custer",
+        "points": 450.0,
+        "position": 32,
+        "team": "Haas Factory Team",
+        "wins": 0
+      },
+      {
+        "competitor": "person:connor-zilisch",
+        "name": "Connor Zilisch",
+        "points": 410.0,
+        "position": 33,
+        "team": "Trackhouse Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:ty-dillon",
+        "name": "Ty Dillon",
+        "points": 395.0,
+        "position": 34,
+        "team": "Kaulig Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:cody-ware",
+        "name": "Cody Ware",
+        "points": 264.0,
+        "position": 35,
+        "team": "Rick Ware Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:kyle-busch",
+        "name": "Kyle Busch",
+        "points": 217.0,
+        "position": 36,
+        "team": "Richard Childress Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:casey-mears",
+        "name": "Casey Mears",
+        "points": 12.0,
+        "position": 37,
+        "team": "Beard Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:kevin-magnussen",
+        "name": "Kevin Magnussen",
+        "points": 11.0,
+        "position": 38,
+        "team": "Trackhouse Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:jimmie-johnson",
+        "name": "Jimmie Johnson",
+        "points": 9.0,
+        "position": 39,
+        "team": "Legacy Motor Club",
+        "wins": 0
+      },
+      {
+        "competitor": "person:katherine-legge",
+        "name": "Katherine Legge",
+        "points": 8.0,
+        "position": 40,
+        "team": "Live Fast Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:bj-mcleod",
+        "name": "BJ McLeod",
+        "points": 8.0,
+        "position": 41,
+        "team": "NY Racing Team",
+        "wins": 0
+      },
+      {
+        "competitor": "person:corey-heim",
+        "name": "Corey Heim",
+        "points": 0.0,
+        "position": 42,
+        "team": "23XI Racing",
+        "wins": 2
+      },
+      {
+        "competitor": "person:harrison-burton",
+        "name": "Harrison Burton",
+        "points": 0.0,
+        "position": 43,
+        "team": "23XI Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:austin-hill",
+        "name": "Austin Hill",
+        "points": 0.0,
+        "position": 44,
+        "team": "Richard Childress Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:joey-gase",
+        "name": "Joey Gase",
+        "points": 0.0,
+        "position": 45,
+        "team": "NY Racing Team",
+        "wins": 0
+      },
+      {
+        "competitor": "person:jj-yeley",
+        "name": "JJ Yeley",
+        "points": 0.0,
+        "position": 46,
+        "team": "NY Racing Team",
+        "wins": 0
+      },
+      {
+        "competitor": "person:justin-haley",
+        "name": "Justin Haley",
+        "points": 0.0,
+        "position": 47,
+        "team": "Spire Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:justin-allgaier",
+        "name": "Justin Allgaier",
+        "points": 0.0,
+        "position": 48,
+        "team": "Hendrick Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:gray-gaulding",
+        "name": "Gray Gaulding",
+        "points": 0.0,
+        "position": 49,
+        "team": "Garage 66",
+        "wins": 0
+      },
+      {
+        "competitor": "person:daniel-dye",
+        "name": "Daniel Dye",
+        "points": 0.0,
+        "position": 50,
+        "team": "Live Fast Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:jesse-love",
+        "name": "Jesse Love",
+        "points": 0.0,
+        "position": 51,
+        "team": "Richard Childress Racing",
+        "wins": 0
+      },
+      {
+        "competitor": "person:chad-finchum",
+        "name": "Chad Finchum",
+        "points": 0.0,
+        "position": 52,
+        "team": "Garage 66",
+        "wins": 0
+      },
+      {
+        "competitor": "person:anthony-alfredo",
+        "name": "Anthony Alfredo",
+        "points": 0.0,
+        "position": 53,
+        "team": "Hendrick Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:josh-bilicki",
+        "name": "Josh Bilicki",
+        "points": 0.0,
+        "position": 54,
+        "team": "Garage 66",
+        "wins": 0
+      },
+      {
+        "competitor": "person:timmy-hill",
+        "name": "Timmy Hill",
+        "points": 0.0,
+        "position": 55,
+        "team": "Garage 66",
+        "wins": 0
+      },
+      {
+        "competitor": "person:chandler-smith",
+        "name": "Chandler Smith",
+        "points": 0.0,
+        "position": 56,
+        "team": "Front Row Motorsports",
+        "wins": 0
+      },
+      {
+        "competitor": "person:corey-lajoie",
+        "name": "Corey LaJoie",
+        "points": 0.0,
+        "position": 57,
+        "team": "RFK Racing",
+        "wins": 0
+      }
+    ],
+    "season": "2026",
+    "series": "nascar-cup",
+    "source": "calculated"
+  },
+  {
+    "after_round": 36,
+    "kind": "teams",
+    "rows": [
+      {
+        "competitor": "team:joe-gibbs-racing",
+        "name": "Joe Gibbs Racing",
+        "points": 4782.0,
+        "position": 1,
+        "team": null,
+        "wins": 10
+      },
+      {
+        "competitor": "team:hendrick-motorsports",
+        "name": "Hendrick Motorsports",
+        "points": 3720.0,
+        "position": 2,
+        "team": null,
+        "wins": 6
+      },
+      {
+        "competitor": "team:team-penske",
+        "name": "Team Penske",
+        "points": 3243.0,
+        "position": 3,
+        "team": null,
+        "wins": 7
+      },
+      {
+        "competitor": "team:23xi-racing",
+        "name": "23XI Racing",
+        "points": 2655.0,
+        "position": 4,
+        "team": null,
+        "wins": 8
+      },
+      {
+        "competitor": "team:spire-motorsports",
+        "name": "Spire Motorsports",
+        "points": 2477.0,
+        "position": 5,
+        "team": null,
+        "wins": 2
+      },
+      {
+        "competitor": "team:rfk-racing",
+        "name": "RFK Racing",
+        "points": 2446.0,
+        "position": 6,
+        "team": null,
+        "wins": 1
+      },
+      {
+        "competitor": "team:trackhouse-racing",
+        "name": "Trackhouse Racing",
+        "points": 1942.0,
+        "position": 7,
+        "team": null,
+        "wins": 2
+      },
+      {
+        "competitor": "team:front-row-motorsports",
+        "name": "Front Row Motorsports",
+        "points": 1723.0,
+        "position": 8,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:legacy-motor-club",
+        "name": "Legacy Motor Club",
+        "points": 1163.0,
+        "position": 9,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:kaulig-racing",
+        "name": "Kaulig Racing",
+        "points": 1001.0,
+        "position": 10,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:richard-childress-racing",
+        "name": "Richard Childress Racing",
+        "points": 816.0,
+        "position": 11,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:wood-brothers-racing",
+        "name": "Wood Brothers Racing",
+        "points": 671.0,
+        "position": 12,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:hyak-motorsports",
+        "name": "HYAK Motorsports",
+        "points": 523.0,
+        "position": 13,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:haas-factory-team",
+        "name": "Haas Factory Team",
+        "points": 450.0,
+        "position": 14,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:rick-ware-racing",
+        "name": "Rick Ware Racing",
+        "points": 264.0,
+        "position": 15,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:live-fast-motorsports",
+        "name": "Live Fast Motorsports",
+        "points": 12.0,
+        "position": 16,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:garage-66",
+        "name": "Garage 66",
+        "points": 6.0,
+        "position": 17,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:beard-motorsports",
+        "name": "Beard Motorsports",
+        "points": 6.0,
+        "position": 18,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:ny-racing-team",
+        "name": "NY Racing Team",
+        "points": 4.0,
+        "position": 19,
+        "team": null,
+        "wins": 0
+      },
+      {
+        "competitor": "team:jr-motorsports",
+        "name": "JR Motorsports",
+        "points": 0.0,
+        "position": 20,
+        "team": null,
+        "wins": 0
+      }
+    ],
+    "season": "2026",
+    "series": "nascar-cup",
+    "source": "calculated"
+  }
+]

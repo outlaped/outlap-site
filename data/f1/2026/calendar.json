@@ -1,0 +1,1405 @@
+[
+  {
+    "circuit": "Albert Park Grand Prix Circuit",
+    "country": "Australia",
+    "counts_for_championship": true,
+    "end_date": "2026-03-08",
+    "extra": {},
+    "key": "f1:2026:01",
+    "name": "Australian Grand Prix",
+    "round": 1,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:01:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-03-06T01:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:01:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-03-06T05:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:01:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-03-07T01:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:01:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-03-07T05:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:01:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-08T04:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-03-06",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Shanghai International Circuit",
+    "country": "China",
+    "counts_for_championship": true,
+    "end_date": "2026-03-15",
+    "extra": {},
+    "key": "f1:2026:02",
+    "name": "Chinese Grand Prix",
+    "round": 2,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:02:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-03-13T03:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:02:sprint_qualifying",
+        "name": "Sprint Qualifying",
+        "number": null,
+        "start_utc": "2026-03-13T07:30:00Z",
+        "status": "scheduled",
+        "type": "sprint_qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:02:sprint",
+        "name": "Sprint",
+        "number": null,
+        "start_utc": "2026-03-14T03:00:00Z",
+        "status": "finished",
+        "type": "sprint"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:02:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-03-14T07:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:02:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-15T07:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-03-13",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Suzuka Circuit",
+    "country": "Japan",
+    "counts_for_championship": true,
+    "end_date": "2026-03-29",
+    "extra": {},
+    "key": "f1:2026:03",
+    "name": "Japanese Grand Prix",
+    "round": 3,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:03:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-03-27T02:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:03:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-03-27T06:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:03:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-03-28T02:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:03:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-03-28T06:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:03:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-29T05:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-03-27",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Miami International Autodrome",
+    "country": "USA",
+    "counts_for_championship": true,
+    "end_date": "2026-05-03",
+    "extra": {},
+    "key": "f1:2026:04",
+    "name": "Miami Grand Prix",
+    "round": 4,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:04:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-05-01T16:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:04:sprint_qualifying",
+        "name": "Sprint Qualifying",
+        "number": null,
+        "start_utc": "2026-05-01T20:30:00Z",
+        "status": "scheduled",
+        "type": "sprint_qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:04:sprint",
+        "name": "Sprint",
+        "number": null,
+        "start_utc": "2026-05-02T16:00:00Z",
+        "status": "finished",
+        "type": "sprint"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:04:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-05-02T20:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:04:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-03T20:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-01",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Circuit Gilles Villeneuve",
+    "country": "Canada",
+    "counts_for_championship": true,
+    "end_date": "2026-05-24",
+    "extra": {},
+    "key": "f1:2026:05",
+    "name": "Canadian Grand Prix",
+    "round": 5,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:05:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-05-22T16:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:05:sprint_qualifying",
+        "name": "Sprint Qualifying",
+        "number": null,
+        "start_utc": "2026-05-22T20:30:00Z",
+        "status": "scheduled",
+        "type": "sprint_qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:05:sprint",
+        "name": "Sprint",
+        "number": null,
+        "start_utc": "2026-05-23T16:00:00Z",
+        "status": "finished",
+        "type": "sprint"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:05:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-05-23T20:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:05:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-24T20:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-22",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Circuit de Monaco",
+    "country": "Monaco",
+    "counts_for_championship": true,
+    "end_date": "2026-06-07",
+    "extra": {},
+    "key": "f1:2026:06",
+    "name": "Monaco Grand Prix",
+    "round": 6,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:06:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-06-05T11:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:06:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-06-05T15:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:06:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-06-06T10:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:06:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-06-06T14:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:06:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-07T13:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-05",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Circuit de Barcelona-Catalunya",
+    "country": "Spain",
+    "counts_for_championship": true,
+    "end_date": "2026-06-14",
+    "extra": {},
+    "key": "f1:2026:07",
+    "name": "Barcelona Grand Prix",
+    "round": 7,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:07:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-06-12T11:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:07:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-06-12T15:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:07:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-06-13T10:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:07:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-06-13T14:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:07:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-14T13:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-12",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Red Bull Ring",
+    "country": "Austria",
+    "counts_for_championship": true,
+    "end_date": "2026-06-28",
+    "extra": {},
+    "key": "f1:2026:08",
+    "name": "Austrian Grand Prix",
+    "round": 8,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:08:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-06-26T11:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:08:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-06-26T15:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:08:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-06-27T10:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:08:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-06-27T14:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:08:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-28T13:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-26",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Silverstone Circuit",
+    "country": "UK",
+    "counts_for_championship": true,
+    "end_date": "2026-07-05",
+    "extra": {},
+    "key": "f1:2026:09",
+    "name": "British Grand Prix",
+    "round": 9,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:09:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-07-03T11:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:09:sprint_qualifying",
+        "name": "Sprint Qualifying",
+        "number": null,
+        "start_utc": "2026-07-03T15:30:00Z",
+        "status": "scheduled",
+        "type": "sprint_qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:09:sprint",
+        "name": "Sprint",
+        "number": null,
+        "start_utc": "2026-07-04T11:00:00Z",
+        "status": "finished",
+        "type": "sprint"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:09:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-07-04T15:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:09:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-07-05T14:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-07-03",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Circuit de Spa-Francorchamps",
+    "country": "Belgium",
+    "counts_for_championship": true,
+    "end_date": "2026-07-19",
+    "extra": {},
+    "key": "f1:2026:10",
+    "name": "Belgian Grand Prix",
+    "round": 10,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:10:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-07-17T11:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:10:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-07-17T15:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:10:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-07-18T10:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:10:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-07-18T14:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:10:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-07-19T13:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-07-17",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Hungaroring",
+    "country": "Hungary",
+    "counts_for_championship": true,
+    "end_date": "2026-07-26",
+    "extra": {},
+    "key": "f1:2026:11",
+    "name": "Hungarian Grand Prix",
+    "round": 11,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:11:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-07-24T11:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:11:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-07-24T15:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:11:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-07-25T10:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:11:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-07-25T14:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:11:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-07-26T13:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-07-24",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Circuit Park Zandvoort",
+    "country": "Netherlands",
+    "counts_for_championship": true,
+    "end_date": "2026-08-23",
+    "extra": {},
+    "key": "f1:2026:12",
+    "name": "Dutch Grand Prix",
+    "round": 12,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:12:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-08-21T10:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:12:sprint_qualifying",
+        "name": "Sprint Qualifying",
+        "number": null,
+        "start_utc": "2026-08-21T14:30:00Z",
+        "status": "scheduled",
+        "type": "sprint_qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:12:sprint",
+        "name": "Sprint",
+        "number": null,
+        "start_utc": "2026-08-22T10:00:00Z",
+        "status": "finished",
+        "type": "sprint"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:12:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-08-22T14:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:12:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-08-23T13:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-08-21",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Autodromo Nazionale di Monza",
+    "country": "Italy",
+    "counts_for_championship": true,
+    "end_date": "2026-09-06",
+    "extra": {},
+    "key": "f1:2026:13",
+    "name": "Italian Grand Prix",
+    "round": 13,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:13:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-09-04T10:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:13:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-09-04T14:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:13:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-09-05T10:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:13:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-09-05T14:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:13:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-09-06T13:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-09-04",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Madring",
+    "country": "Spain",
+    "counts_for_championship": true,
+    "end_date": "2026-09-13",
+    "extra": {},
+    "key": "f1:2026:14",
+    "name": "Spanish Grand Prix",
+    "round": 14,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:14:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-09-11T11:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:14:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-09-11T15:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:14:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-09-12T10:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:14:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-09-12T14:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:14:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-09-13T13:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-09-11",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Baku City Circuit",
+    "country": "Azerbaijan",
+    "counts_for_championship": true,
+    "end_date": "2026-09-26",
+    "extra": {},
+    "key": "f1:2026:15",
+    "name": "Azerbaijan Grand Prix",
+    "round": 15,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:15:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-09-24T08:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:15:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-09-24T12:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:15:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-09-25T08:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:15:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-09-25T12:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:15:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-09-26T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-09-24",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Sepang International Circuit",
+    "country": "Malaysia",
+    "counts_for_championship": true,
+    "end_date": "2026-10-04",
+    "extra": {},
+    "key": "f1:2026:16",
+    "name": "Bahrain Grand Prix in Malaysia",
+    "round": 16,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:16:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-10-02T04:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:16:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-10-02T08:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:16:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-10-03T04:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:16:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-10-03T08:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:16:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-04T07:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-02",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Marina Bay Street Circuit",
+    "country": "Singapore",
+    "counts_for_championship": true,
+    "end_date": "2026-10-11",
+    "extra": {},
+    "key": "f1:2026:17",
+    "name": "Singapore Grand Prix",
+    "round": 17,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:17:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-10-09T08:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:17:sprint_qualifying",
+        "name": "Sprint Qualifying",
+        "number": null,
+        "start_utc": "2026-10-09T12:30:00Z",
+        "status": "scheduled",
+        "type": "sprint_qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:17:sprint",
+        "name": "Sprint",
+        "number": null,
+        "start_utc": "2026-10-10T09:00:00Z",
+        "status": "finished",
+        "type": "sprint"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:17:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-10-10T13:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:17:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-11T12:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-09",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Circuit of the Americas",
+    "country": "USA",
+    "counts_for_championship": true,
+    "end_date": "2026-10-25",
+    "extra": {},
+    "key": "f1:2026:18",
+    "name": "United States Grand Prix",
+    "round": 18,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:18:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-10-23T17:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:18:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-10-23T21:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:18:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-10-24T17:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:18:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-10-24T21:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:18:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-25T20:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-23",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Autódromo Hermanos Rodríguez",
+    "country": "Mexico",
+    "counts_for_championship": true,
+    "end_date": "2026-11-01",
+    "extra": {},
+    "key": "f1:2026:19",
+    "name": "Mexico City Grand Prix",
+    "round": 19,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:19:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-10-30T18:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:19:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-10-30T22:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:19:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-10-31T17:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:19:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-10-31T21:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:19:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-11-01T20:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-30",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Autódromo José Carlos Pace",
+    "country": "Brazil",
+    "counts_for_championship": true,
+    "end_date": "2026-11-08",
+    "extra": {},
+    "key": "f1:2026:20",
+    "name": "Brazilian Grand Prix",
+    "round": 20,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:20:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-11-06T15:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:20:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-11-06T19:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:20:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-11-07T14:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:20:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-11-07T18:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:20:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-11-08T17:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-11-06",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Las Vegas Strip Street Circuit",
+    "country": "USA",
+    "counts_for_championship": true,
+    "end_date": "2026-11-22",
+    "extra": {},
+    "key": "f1:2026:21",
+    "name": "Las Vegas Grand Prix",
+    "round": 21,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:21:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-11-20T00:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:21:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-11-20T04:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:21:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-11-21T00:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:21:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-11-21T04:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:21:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-11-22T04:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-11-20",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Lusail International Circuit",
+    "country": "Qatar",
+    "counts_for_championship": true,
+    "end_date": "2026-11-29",
+    "extra": {},
+    "key": "f1:2026:22",
+    "name": "Qatar Grand Prix",
+    "round": 22,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:22:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-11-27T13:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:22:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-11-27T17:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:22:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-11-28T14:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:22:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-11-28T18:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:22:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-11-29T16:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-11-27",
+    "status": "scheduled"
+  },
+  {
+    "circuit": "Yas Marina Circuit",
+    "country": "UAE",
+    "counts_for_championship": true,
+    "end_date": "2026-12-06",
+    "extra": {},
+    "key": "f1:2026:23",
+    "name": "Abu Dhabi Grand Prix",
+    "round": 23,
+    "season": "2026",
+    "series": "f1",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "f1:2026:23:practice1",
+        "name": "Practice 1",
+        "number": 1,
+        "start_utc": "2026-12-04T09:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:23:practice2",
+        "name": "Practice 2",
+        "number": 2,
+        "start_utc": "2026-12-04T13:00:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:23:practice3",
+        "name": "Practice 3",
+        "number": 3,
+        "start_utc": "2026-12-05T10:30:00Z",
+        "status": "scheduled",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:23:qualifying",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-12-05T14:00:00Z",
+        "status": "scheduled",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "f1:2026:23:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-12-06T13:00:00Z",
+        "status": "scheduled",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-12-04",
+    "status": "scheduled"
+  }
+]

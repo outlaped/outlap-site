@@ -1,0 +1,1883 @@
+[
+  {
+    "circuit": "Chang International Circuit",
+    "country": "Thailand",
+    "counts_for_championship": true,
+    "end_date": "2026-03-01",
+    "extra": {
+      "source_event_id": "f3fd8ba7-2966-46bd-8687-b92047f5e733",
+      "sponsored_name": "PT Grand Prix of Thailand"
+    },
+    "key": "moto3:2026:01",
+    "name": "Grand Prix Of Thailand",
+    "round": 1,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "d6534b82-a08e-4060-98bf-8fb7f2adc99b"
+        },
+        "key": "moto3:2026:01:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-02-27T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "cddcb399-7651-4047-a3e3-01beea21a565"
+        },
+        "key": "moto3:2026:01:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-02-27T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "da944858-33c4-4125-a9d5-8e8b0b9d766a"
+        },
+        "key": "moto3:2026:01:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-02-28T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "0b62ebd9-a063-4c26-94bb-88d608d1bca4"
+        },
+        "key": "moto3:2026:01:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-02-28T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "29436d09-5fc9-462a-86e1-cda67f59793f"
+        },
+        "key": "moto3:2026:01:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-02-28T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "08317214-1726-4b26-abdc-9362d7b38532"
+        },
+        "key": "moto3:2026:01:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-01T12:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-02-27",
+    "status": "finished"
+  },
+  {
+    "circuit": "Autódromo Internacional de Goiânia - Ayrton Senna",
+    "country": "Brazil",
+    "counts_for_championship": true,
+    "end_date": "2026-03-22",
+    "extra": {
+      "source_event_id": "738a8b22-f744-4c75-847b-a2565dce17de",
+      "sponsored_name": "Estrella Galicia 0,0 Grand Prix of Brazil"
+    },
+    "key": "moto3:2026:02",
+    "name": "Grand Prix Of Brazil",
+    "round": 2,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "8abc4bcd-5e04-44dc-98b2-337aba1d4050"
+        },
+        "key": "moto3:2026:02:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-03-20T10:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "7db698ad-e2d3-4d00-96e5-e683cad70855"
+        },
+        "key": "moto3:2026:02:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-03-20T14:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "4ccbe29e-47b4-46ff-9e64-48310498d0ca"
+        },
+        "key": "moto3:2026:02:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-03-21T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "81f7a72d-544e-48e7-8c34-3e07709a9c5e"
+        },
+        "key": "moto3:2026:02:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-03-21T17:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "2abd5675-877f-4de8-8cc6-1c117ffb30d8"
+        },
+        "key": "moto3:2026:02:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-03-21T17:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "83f359d7-03f3-420d-93d1-78e03fe677df"
+        },
+        "key": "moto3:2026:02:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-22T12:00:00Z",
+        "status": "finished",
+        "type": "race"
+      },
+      {
+        "extra": {
+          "source_session_id": "12e04436-7d85-4d4e-b1d6-dc7ee747738e"
+        },
+        "key": "moto3:2026:02:race2",
+        "name": "Race 2",
+        "number": 2,
+        "start_utc": "2026-03-22T12:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-03-20",
+    "status": "finished"
+  },
+  {
+    "circuit": "Circuit Of The Americas",
+    "country": "United States of America",
+    "counts_for_championship": true,
+    "end_date": "2026-03-29",
+    "extra": {
+      "source_event_id": "782c929d-faaf-44e2-9d6f-0fde033855be",
+      "sponsored_name": "Red Bull Grand Prix of The United States"
+    },
+    "key": "moto3:2026:03",
+    "name": "Grand Prix Of The United States",
+    "round": 3,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "23ddd489-b4b4-4b53-b666-6f8288ba9eec"
+        },
+        "key": "moto3:2026:03:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-03-27T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "2a0c4b32-3dc9-496c-9167-c77a07377a61"
+        },
+        "key": "moto3:2026:03:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-03-27T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "d04ecfc4-1a1d-4be2-8b01-12d78515ccff"
+        },
+        "key": "moto3:2026:03:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-03-28T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "25f78143-fcef-4343-8d0f-4630c8b68330"
+        },
+        "key": "moto3:2026:03:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-03-28T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "4ffc7eab-979f-4c22-8d54-072e309b9b0b"
+        },
+        "key": "moto3:2026:03:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-03-28T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "85813e69-23e3-4b15-85ce-9ec8e44a0bfb"
+        },
+        "key": "moto3:2026:03:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-29T12:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-03-27",
+    "status": "finished"
+  },
+  {
+    "circuit": "Circuito de Jerez - Ángel Nieto",
+    "country": "Spain",
+    "counts_for_championship": true,
+    "end_date": "2026-04-26",
+    "extra": {
+      "source_event_id": "506917f4-179d-4e1d-b750-805c15bab8d7",
+      "sponsored_name": "Estrella Galicia 0,0 Grand Prix of Spain"
+    },
+    "key": "moto3:2026:04",
+    "name": "Grand Prix Of Spain",
+    "round": 4,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "befe6afd-7d47-4d66-9bc3-e2dc64b4e6d3"
+        },
+        "key": "moto3:2026:04:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-04-24T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "d4904f71-01f6-4a30-ae51-c70b49c979bc"
+        },
+        "key": "moto3:2026:04:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-04-24T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "eda88572-1d1b-4f4f-b26f-fede7668f56e"
+        },
+        "key": "moto3:2026:04:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-04-25T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "a5b693ab-b262-4489-9397-916a44d1104f"
+        },
+        "key": "moto3:2026:04:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-04-25T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "8fd31d4d-90c6-452f-a6d9-d4aef81d6b25"
+        },
+        "key": "moto3:2026:04:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-04-25T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "7e143e9e-d364-46cf-9bc2-e0af92702476"
+        },
+        "key": "moto3:2026:04:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-04-26T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-04-24",
+    "status": "finished"
+  },
+  {
+    "circuit": "Le Mans",
+    "country": "France",
+    "counts_for_championship": true,
+    "end_date": "2026-05-10",
+    "extra": {
+      "source_event_id": "edcfdba3-7a1f-44f3-8fe8-1f8a6609770c",
+      "sponsored_name": "Michelin Grand Prix of France"
+    },
+    "key": "moto3:2026:05",
+    "name": "Grand Prix De France",
+    "round": 5,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "a040b367-18fa-445f-9de2-424b41a51572"
+        },
+        "key": "moto3:2026:05:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-05-08T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "01b12e9b-f0de-4901-b22b-8e0da68ced0c"
+        },
+        "key": "moto3:2026:05:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-08T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "23e302f9-d6a7-4d48-848a-383672deb6e1"
+        },
+        "key": "moto3:2026:05:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-05-09T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "37dde024-31ae-41ad-a015-0974caab8e81"
+        },
+        "key": "moto3:2026:05:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-05-09T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "c325fcd7-6174-4530-891e-f833c6a0c9dd"
+        },
+        "key": "moto3:2026:05:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-05-09T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "8d9ef6b6-798f-496b-b95e-6069a8172000"
+        },
+        "key": "moto3:2026:05:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-10T11:05:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-08",
+    "status": "finished"
+  },
+  {
+    "circuit": "Circuit de Barcelona-Catalunya",
+    "country": "Spain",
+    "counts_for_championship": true,
+    "end_date": "2026-05-17",
+    "extra": {
+      "source_event_id": "a0251657-afe5-4d90-a66f-d4779babd571",
+      "sponsored_name": "Monster Energy Grand Prix of Catalonia"
+    },
+    "key": "moto3:2026:06",
+    "name": "Grand Prix Of Catalonia",
+    "round": 6,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "b9e27670-7613-4cf1-8f8c-64f280f7db59"
+        },
+        "key": "moto3:2026:06:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-05-15T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "18f0e364-e06d-4388-8fac-3dae415f7765"
+        },
+        "key": "moto3:2026:06:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-15T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "a774f343-092b-4994-bc0d-faf76cb7a26e"
+        },
+        "key": "moto3:2026:06:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-05-16T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "0ee25717-e472-4afb-9a60-d42968e6b5d0"
+        },
+        "key": "moto3:2026:06:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-05-16T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "e0bd426a-2691-4336-a992-dab0737a3813"
+        },
+        "key": "moto3:2026:06:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-05-16T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "e91a9725-6ee8-4fbd-8893-a900915790f0"
+        },
+        "key": "moto3:2026:06:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-17T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-15",
+    "status": "finished"
+  },
+  {
+    "circuit": "Autodromo Internazionale del Mugello",
+    "country": "Italy",
+    "counts_for_championship": true,
+    "end_date": "2026-05-31",
+    "extra": {
+      "source_event_id": "dd266adb-3930-4099-a3d1-a9807362f048",
+      "sponsored_name": "BREMBO GRAND PRIX OF ITALY "
+    },
+    "key": "moto3:2026:07",
+    "name": "Grand Prix Of Italy",
+    "round": 7,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "e15c8237-acef-4be4-898e-1a394a23ef4c"
+        },
+        "key": "moto3:2026:07:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-05-29T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "009f5b7d-5603-491b-a9b2-4cefdbfd3695"
+        },
+        "key": "moto3:2026:07:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-29T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "609e8ff5-ce43-42d6-bac1-81133ef1ea33"
+        },
+        "key": "moto3:2026:07:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-05-30T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "32ec1219-cfb0-40d5-af09-0362f81e5bbe"
+        },
+        "key": "moto3:2026:07:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-05-30T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "d91ec4ed-da30-468a-8145-73e384e66540"
+        },
+        "key": "moto3:2026:07:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-05-30T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "99dd3e07-89bb-4f70-80ae-1beca614cc98"
+        },
+        "key": "moto3:2026:07:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-31T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-29",
+    "status": "finished"
+  },
+  {
+    "circuit": "Balaton Park Circuit",
+    "country": "Hungary",
+    "counts_for_championship": true,
+    "end_date": "2026-06-07",
+    "extra": {
+      "source_event_id": "4bd780c9-9da4-48c6-a69f-ebfd6bf8a425",
+      "sponsored_name": "GRAND PRIX OF HUNGARY "
+    },
+    "key": "moto3:2026:08",
+    "name": "Grand Prix Of Hungary",
+    "round": 8,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "2042c1dd-5527-4e48-98b8-8a9c3292ae87"
+        },
+        "key": "moto3:2026:08:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-06-05T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "3233196b-5368-4a5a-8885-9e924708a779"
+        },
+        "key": "moto3:2026:08:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-06-05T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "b3727c55-d89a-4b69-8c8b-bdf1706bc3aa"
+        },
+        "key": "moto3:2026:08:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-06-06T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "6108b145-1a6d-490c-b9fb-5c647551bc07"
+        },
+        "key": "moto3:2026:08:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-06-06T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "99e7f045-7adf-408c-897c-e9223a0a29c2"
+        },
+        "key": "moto3:2026:08:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-06-06T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "6ddbec0c-b25a-47d6-a646-ff7a4793d0cc"
+        },
+        "key": "moto3:2026:08:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-07T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-05",
+    "status": "finished"
+  },
+  {
+    "circuit": "CREDITAS Autodrom Brno",
+    "country": "Czechia",
+    "counts_for_championship": true,
+    "end_date": "2026-06-21",
+    "extra": {
+      "source_event_id": "f9d2e80c-431b-485f-afcf-671950648ad7",
+      "sponsored_name": "MONSTER ENERGY GRAND PRIX OF CZECHIA "
+    },
+    "key": "moto3:2026:09",
+    "name": "Grand Prix Of Czechia",
+    "round": 9,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "f75f6ad0-2cfa-4859-a7fb-2c7aa7f010fc"
+        },
+        "key": "moto3:2026:09:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-06-19T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "bc202cb5-0e82-4851-92be-f0b3c9fc1249"
+        },
+        "key": "moto3:2026:09:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-06-19T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "340a9bc6-194c-4ad5-80e1-a04cc8dcca88"
+        },
+        "key": "moto3:2026:09:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-06-20T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "cde72570-a505-4e3c-9dec-52bdcd5fefeb"
+        },
+        "key": "moto3:2026:09:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-06-20T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "cd5de04e-828e-44b0-8154-d597396fc4ee"
+        },
+        "key": "moto3:2026:09:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-06-20T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "9ebf80d4-1ff7-4ec4-8ebc-6d785e785203"
+        },
+        "key": "moto3:2026:09:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-21T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-19",
+    "status": "finished"
+  },
+  {
+    "circuit": "TT Circuit Assen",
+    "country": "Netherlands",
+    "counts_for_championship": true,
+    "end_date": "2026-06-28",
+    "extra": {
+      "source_event_id": "83804cb1-a417-4213-b727-37f84b26d36e",
+      "sponsored_name": "TISSOT GRAND PRIX OF THE NETHERLANDS "
+    },
+    "key": "moto3:2026:10",
+    "name": "Grand Prix Of The Netherlands",
+    "round": 10,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "1fd1f99e-4014-4e30-9266-8e4cdb755d65"
+        },
+        "key": "moto3:2026:10:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-06-26T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "c909dfc0-5c24-4b06-88c3-01fd6a61d5c7"
+        },
+        "key": "moto3:2026:10:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-06-26T13:20:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "720d75ce-18da-4aa2-8fd9-17f813df6603"
+        },
+        "key": "moto3:2026:10:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-06-27T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "d2ba86e9-5c2b-448e-b010-860c9bca6849"
+        },
+        "key": "moto3:2026:10:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-06-27T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "1b7626c5-9a51-4041-81f5-aa1bf62bb51e"
+        },
+        "key": "moto3:2026:10:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-06-27T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "676605ed-b54b-4241-b6ff-137142753a72"
+        },
+        "key": "moto3:2026:10:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-28T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-26",
+    "status": "finished"
+  },
+  {
+    "circuit": "Sachsenring",
+    "country": "Germany",
+    "counts_for_championship": true,
+    "end_date": "2026-07-12",
+    "extra": {
+      "source_event_id": "b26a84f7-2d9b-4cc5-a3e5-3d1abe916d8c",
+      "sponsored_name": "LIQUI MOLY GRAND PRIX OF GERMANY "
+    },
+    "key": "moto3:2026:11",
+    "name": "Grand Prix Of Germany",
+    "round": 11,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "28f99eca-277c-4e2f-92a4-6d51a7de6575"
+        },
+        "key": "moto3:2026:11:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-07-10T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "bf5f7320-c10b-4d7b-9519-93a51721615a"
+        },
+        "key": "moto3:2026:11:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-07-10T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "71edae39-a5d0-45f0-bce8-2c1f01ac47d4"
+        },
+        "key": "moto3:2026:11:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-07-11T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "088b999d-b3fe-4371-b554-5e76c49f6477"
+        },
+        "key": "moto3:2026:11:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-07-11T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "fe37ffd3-f958-4ad1-af3e-433bcc87ecba"
+        },
+        "key": "moto3:2026:11:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-07-11T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "df506323-3165-44ce-8399-ab3a26fab80e"
+        },
+        "key": "moto3:2026:11:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-07-12T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-07-10",
+    "status": "finished"
+  },
+  {
+    "circuit": "Silverstone Circuit",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "counts_for_championship": true,
+    "end_date": "2026-08-09",
+    "extra": {
+      "source_event_id": "6a16e0cb-ef4b-44b1-92e5-2e958cca0815",
+      "sponsored_name": "QATAR AIRWAYS GRAND PRIX OF GREAT BRITAIN "
+    },
+    "key": "moto3:2026:12",
+    "name": "Grand Prix Of Great Britain",
+    "round": 12,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "0acf61a4-2268-40ba-85d0-75fd5c6d471a"
+        },
+        "key": "moto3:2026:12:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-08-07T10:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "34a136b7-098c-40e8-9a13-f4d5467bc2b4"
+        },
+        "key": "moto3:2026:12:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-08-07T14:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "391fe77c-5c50-4c30-a63d-c01e8e1e39d7"
+        },
+        "key": "moto3:2026:12:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-08-08T09:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "1ffabdb4-d536-4bef-a949-47ae75fa6c95"
+        },
+        "key": "moto3:2026:12:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-08-08T13:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "0c43fd90-f408-48fc-959b-73c996a3ed73"
+        },
+        "key": "moto3:2026:12:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-08-08T14:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "c1a3d584-538d-4f33-94c7-ac641348b875"
+        },
+        "key": "moto3:2026:12:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-08-09T14:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-08-07",
+    "status": "finished"
+  },
+  {
+    "circuit": "MotorLand Aragón",
+    "country": "Spain",
+    "counts_for_championship": true,
+    "end_date": "2026-08-30",
+    "extra": {
+      "source_event_id": "23b7a561-17e4-4aa6-9be3-2529a5b69938",
+      "sponsored_name": "MICHELIN® GRAND PRIX OF ARAGON "
+    },
+    "key": "moto3:2026:13",
+    "name": "Grand Prix Of Aragon",
+    "round": 13,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "13d656c4-57e1-436a-b532-7decfb4dc097"
+        },
+        "key": "moto3:2026:13:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-08-28T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "a008d3c4-efda-4af5-8f7d-1c2fd25f9aef"
+        },
+        "key": "moto3:2026:13:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-08-28T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "de292f88-2d71-4edc-913a-1b4b01c3e480"
+        },
+        "key": "moto3:2026:13:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-08-29T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "5459bd46-a821-4a26-8f08-4067bd6911b9"
+        },
+        "key": "moto3:2026:13:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-08-29T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "ae0a8dee-8ccd-4288-82a5-aadaa5f227c8"
+        },
+        "key": "moto3:2026:13:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-08-29T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "05f90e68-132f-4688-8709-5817fe58cf1c"
+        },
+        "key": "moto3:2026:13:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-08-30T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-08-28",
+    "status": "finished"
+  },
+  {
+    "circuit": "Misano World Circuit Marco Simoncelli",
+    "country": "San Marino",
+    "counts_for_championship": true,
+    "end_date": "2026-09-13",
+    "extra": {
+      "source_event_id": "a5881826-ec88-4a41-8e4c-ba58709d4591",
+      "sponsored_name": "RED BULL GRAND PRIX OF SAN MARINO AND THE RIMINI RIVIERA "
+    },
+    "key": "moto3:2026:14",
+    "name": "Grand Prix Of San Marino",
+    "round": 14,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "532d0ff5-42b9-42cd-a0ff-60e56c3812d5"
+        },
+        "key": "moto3:2026:14:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-09-11T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "f8de6d5a-1d27-405f-bc1c-053e1c603e25"
+        },
+        "key": "moto3:2026:14:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-09-11T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "569544b9-89e1-4dee-9e30-c0ef0419afca"
+        },
+        "key": "moto3:2026:14:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-09-12T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "c1d180b8-4d37-44d9-9519-a980b7e5b709"
+        },
+        "key": "moto3:2026:14:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-09-12T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "22e9229f-b034-4f7d-bbf8-22cb81194bd8"
+        },
+        "key": "moto3:2026:14:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-09-12T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "a94fd21a-01d9-4eb8-bd69-a749dcc09453"
+        },
+        "key": "moto3:2026:14:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-09-13T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-09-11",
+    "status": "finished"
+  },
+  {
+    "circuit": "Red Bull Ring - Spielberg",
+    "country": "Austria",
+    "counts_for_championship": true,
+    "end_date": "2026-09-20",
+    "extra": {
+      "source_event_id": "e191f3f6-218b-4a1c-bbd2-3ed8b5135683",
+      "sponsored_name": "QATAR AIRWAYS GRAND PRIX OF AUSTRIA "
+    },
+    "key": "moto3:2026:15",
+    "name": "Grand Prix Of Austria",
+    "round": 15,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "0911ca3b-ddb1-4e23-a01d-222fb7711f5e"
+        },
+        "key": "moto3:2026:15:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-09-18T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "221c4853-b8e9-4c27-9ac8-0f61d8cf8822"
+        },
+        "key": "moto3:2026:15:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-09-18T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "770db657-0089-4950-9130-48c8ac8a4c28"
+        },
+        "key": "moto3:2026:15:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-09-19T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "b1d8492b-c2f7-4879-9216-0d33b839c825"
+        },
+        "key": "moto3:2026:15:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-09-19T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "90f9a13c-d28b-4d1a-b385-40a3ee54d3b8"
+        },
+        "key": "moto3:2026:15:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-09-19T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "3814d83a-3c10-4946-9423-1adfe8a945bc"
+        },
+        "key": "moto3:2026:15:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-09-20T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-09-18",
+    "status": "finished"
+  },
+  {
+    "circuit": "Mobility Resort Motegi",
+    "country": "Japan",
+    "counts_for_championship": true,
+    "end_date": "2026-10-04",
+    "extra": {
+      "source_event_id": "5a671255-63ca-46e2-bd60-34134bb063b4",
+      "sponsored_name": "MOTUL GRAND PRIX OF JAPAN "
+    },
+    "key": "moto3:2026:16",
+    "name": "Grand Prix Of Japan",
+    "round": 16,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "3fed3291-9ec8-415e-911b-bc3a4f079d64"
+        },
+        "key": "moto3:2026:16:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-10-02T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "7da61374-6777-4d53-ac63-72db570d3175"
+        },
+        "key": "moto3:2026:16:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-10-02T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "039dcc4e-4bbf-4d69-bc6e-1dc3df2eed50"
+        },
+        "key": "moto3:2026:16:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-10-03T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "d18350f0-b76b-4c06-9c17-3925f829ded7"
+        },
+        "key": "moto3:2026:16:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-10-03T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "8aa0c658-32a5-4ea9-a967-6cccb35be09c"
+        },
+        "key": "moto3:2026:16:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-10-03T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "d5974218-4d44-4538-8d8d-3f0dffd510ba"
+        },
+        "key": "moto3:2026:16:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-04T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-02",
+    "status": "finished"
+  },
+  {
+    "circuit": "Pertamina Mandalika Circuit",
+    "country": "Indonesia",
+    "counts_for_championship": true,
+    "end_date": "2026-10-11",
+    "extra": {
+      "source_event_id": "275ca55d-45d3-440f-ad59-17d6b3e6b2d3",
+      "sponsored_name": "PERTAMINA GRAND PRIX OF INDONESIA "
+    },
+    "key": "moto3:2026:17",
+    "name": "Grand Prix Of Indonesia",
+    "round": 17,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "6d0c6bc5-79c9-4fcc-a6f3-f0cf8576aefd"
+        },
+        "key": "moto3:2026:17:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-10-09T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "ef73f697-1b9f-416d-99fa-880e8e9a60b6"
+        },
+        "key": "moto3:2026:17:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-10-09T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "0034b8a7-489e-4e55-b25f-5d4e8d46b485"
+        },
+        "key": "moto3:2026:17:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-10-10T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "cf6d81e8-3e60-4e84-88c5-05dce56c0bdf"
+        },
+        "key": "moto3:2026:17:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-10-10T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "9a57bd1d-fa41-436c-8fb7-d8cac29e4070"
+        },
+        "key": "moto3:2026:17:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-10-10T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "30002200-9ad3-4a11-909e-fed2b6a2110d"
+        },
+        "key": "moto3:2026:17:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-11T12:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-09",
+    "status": "finished"
+  },
+  {
+    "circuit": "Phillip Island",
+    "country": "Australia",
+    "counts_for_championship": true,
+    "end_date": "2026-10-25",
+    "extra": {
+      "source_event_id": "c1dea7a7-e35e-4363-9e28-7997e3bc6fbf",
+      "sponsored_name": "RED BULL GRAND PRIX OF AUSTRALIA"
+    },
+    "key": "moto3:2026:18",
+    "name": "Grand Prix Of Australia",
+    "round": 18,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "fbc5f20e-d712-4c6f-82c5-6450b12f4ba6"
+        },
+        "key": "moto3:2026:18:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-10-23T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "8aafb607-1d1a-4c42-a7fa-0681e237c0be"
+        },
+        "key": "moto3:2026:18:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-10-23T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "460dff71-a6f4-48e4-bbba-05b2d47acfa9"
+        },
+        "key": "moto3:2026:18:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-10-24T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "17042c4c-1c65-417f-9793-dfb1ce9a460b"
+        },
+        "key": "moto3:2026:18:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-10-24T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "34485615-346e-4116-9e12-36f95eced357"
+        },
+        "key": "moto3:2026:18:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-10-24T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "c0c33f19-ce05-45c4-b083-a7ca78bbaee9"
+        },
+        "key": "moto3:2026:18:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-25T11:00:00Z",
+        "status": "cancelled",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-23",
+    "status": "finished"
+  },
+  {
+    "circuit": "Petronas Sepang International Circuit",
+    "country": "Malaysia",
+    "counts_for_championship": true,
+    "end_date": "2026-11-01",
+    "extra": {
+      "source_event_id": "ea2ba334-b943-462f-aedb-084ac38408d1",
+      "sponsored_name": "PETRONAS GRAND PRIX OF MALAYSIA "
+    },
+    "key": "moto3:2026:19",
+    "name": "Grand Prix Of Malaysia",
+    "round": 19,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "e265a440-86da-4c21-80ce-827aaffd2140"
+        },
+        "key": "moto3:2026:19:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-10-30T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "e7611b1f-215e-4ef2-ba89-1379b0ec8448"
+        },
+        "key": "moto3:2026:19:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-10-30T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "06c4a10e-5fd1-4fe6-8d1e-97f5e0905b3e"
+        },
+        "key": "moto3:2026:19:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-10-31T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "df3e67af-7fc3-4fcd-8d8a-158d3bf91d23"
+        },
+        "key": "moto3:2026:19:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-10-31T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "e9e30025-99be-4daa-b32e-95c8e8882407"
+        },
+        "key": "moto3:2026:19:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-10-31T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "968c8825-afb9-4a0a-b8e1-475d399357fc"
+        },
+        "key": "moto3:2026:19:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-11-01T12:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-30",
+    "status": "finished"
+  },
+  {
+    "circuit": "Lusail International Circuit",
+    "country": "Qatar",
+    "counts_for_championship": true,
+    "end_date": "2026-11-08",
+    "extra": {
+      "source_event_id": "5a880aba-62c4-413c-bb2d-b721683dd064",
+      "sponsored_name": "QATAR AIRWAYS GRAND PRIX OF QATAR "
+    },
+    "key": "moto3:2026:20",
+    "name": "Grand Prix Of Qatar",
+    "round": 20,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "1cfd22f3-4e8b-4272-b0b3-9f764e46aa53"
+        },
+        "key": "moto3:2026:20:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-11-06T13:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "364cb3bb-0c08-42c0-8a58-44db4c0c2448"
+        },
+        "key": "moto3:2026:20:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-11-06T17:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "84322f57-7757-491e-8bef-4bbc5a577ecf"
+        },
+        "key": "moto3:2026:20:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-11-07T12:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "07d9b063-bea0-4b6b-a3e0-0e36be11a86a"
+        },
+        "key": "moto3:2026:20:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-11-07T16:50:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "dd77e1ae-668c-42db-8285-ec72238d096d"
+        },
+        "key": "moto3:2026:20:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-11-07T17:15:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "20af2402-4b5d-42a7-bc3b-5c23b82fd346"
+        },
+        "key": "moto3:2026:20:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-11-08T16:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-11-06",
+    "status": "finished"
+  },
+  {
+    "circuit": "Autódromo Internacional do Algarve",
+    "country": "Portugal",
+    "counts_for_championship": true,
+    "end_date": "2026-11-22",
+    "extra": {
+      "source_event_id": "4b3882a8-24b2-4321-aa12-d1847c989438",
+      "sponsored_name": "Repsol Grand Prix of Portugal"
+    },
+    "key": "moto3:2026:21",
+    "name": "Grand Prix Of Portugal",
+    "round": 21,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "93e91b2d-7631-4fa3-949a-4ce0d1ff4be7"
+        },
+        "key": "moto3:2026:21:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-11-20T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "130658c7-4e95-469d-941a-1c60b17a4bc0"
+        },
+        "key": "moto3:2026:21:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-11-20T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "24d0ec5e-5237-4b11-8100-8b40e1ebe047"
+        },
+        "key": "moto3:2026:21:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-11-21T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "26f12837-7dab-475c-86b3-061aa6094087"
+        },
+        "key": "moto3:2026:21:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-11-21T12:15:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "6f646454-e938-46e2-bc22-1978b4b09c87"
+        },
+        "key": "moto3:2026:21:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-11-21T12:40:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "429150c5-ec97-479d-886a-99bb21d3aa65"
+        },
+        "key": "moto3:2026:21:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-11-22T10:05:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-11-20",
+    "status": "finished"
+  },
+  {
+    "circuit": "Circuit Ricardo Tormo",
+    "country": "Spain",
+    "counts_for_championship": true,
+    "end_date": "2026-11-29",
+    "extra": {
+      "source_event_id": "723031d1-27bd-4467-b59c-4cb8f7e081ab",
+      "sponsored_name": "MOTUL GRAND PRIX OF VALENCIA"
+    },
+    "key": "moto3:2026:22",
+    "name": "Grand Prix Of Valencia",
+    "round": 22,
+    "season": "2026",
+    "series": "moto3",
+    "sessions": [
+      {
+        "extra": {
+          "source_session_id": "964ffde5-564d-4229-b208-02c54301b638"
+        },
+        "key": "moto3:2026:22:practice1",
+        "name": "Free Practice 1",
+        "number": 1,
+        "start_utc": "2026-11-27T09:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "c8ca4451-1b31-47a0-aa57-7a9a55f496ef"
+        },
+        "key": "moto3:2026:22:practice_ranked",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-11-27T13:15:00Z",
+        "status": "finished",
+        "type": "practice_ranked"
+      },
+      {
+        "extra": {
+          "source_session_id": "a0ea23b7-e187-4cbb-aa3f-dc3dfc534c03"
+        },
+        "key": "moto3:2026:22:practice2",
+        "name": "Free Practice 2",
+        "number": 2,
+        "start_utc": "2026-11-28T08:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {
+          "source_session_id": "c8d813d7-fc30-4c62-b19b-58681a6bfda3"
+        },
+        "key": "moto3:2026:22:qualifying1",
+        "name": "Qualifying 1",
+        "number": 1,
+        "start_utc": "2026-11-28T12:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "12279b42-cdf5-4550-a3e5-da9dc162cfbd"
+        },
+        "key": "moto3:2026:22:qualifying2",
+        "name": "Qualifying 2",
+        "number": 2,
+        "start_utc": "2026-11-28T13:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "source_session_id": "b1b01842-ff9e-40e8-bee7-cb31b226b1ea"
+        },
+        "key": "moto3:2026:22:race",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-11-29T11:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-11-27",
+    "status": "finished"
+  }
+]

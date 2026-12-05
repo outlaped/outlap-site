@@ -1,0 +1,299 @@
+{
+  "person:ai-ogura": {
+    "country": "JP",
+    "id": "person:ai-ogura",
+    "name": "Ai Ogura",
+    "number": "79",
+    "source_ids": {
+      "pulselive": "eb47c439-e136-40ff-9534-5c612853f529"
+    }
+  },
+  "person:aleix-espargaro": {
+    "country": "ES",
+    "id": "person:aleix-espargaro",
+    "name": "Aleix Espargaro",
+    "number": "41",
+    "source_ids": {
+      "pulselive": "4cff2dfb-2feb-4264-9a17-8a67189c204c"
+    }
+  },
+  "person:alex-marquez": {
+    "country": "ES",
+    "id": "person:alex-marquez",
+    "name": "Alex Marquez",
+    "number": "73",
+    "source_ids": {
+      "pulselive": "e7e4c72e-952e-4f64-8e8a-a47ff590fade"
+    }
+  },
+  "person:alex-rins": {
+    "country": "ES",
+    "id": "person:alex-rins",
+    "name": "Alex Rins",
+    "number": "42",
+    "source_ids": {
+      "pulselive": "56475aa3-f3d1-485a-b6db-ca1149e1b6fa"
+    }
+  },
+  "person:augusto-fernandez": {
+    "country": "ES",
+    "id": "person:augusto-fernandez",
+    "name": "Augusto Fernandez",
+    "number": "47",
+    "source_ids": {
+      "pulselive": "1113c9b8-c231-4ba7-a352-4c11c92ab9df"
+    }
+  },
+  "person:brad-binder": {
+    "country": "ZA",
+    "id": "person:brad-binder",
+    "name": "Brad Binder",
+    "number": "33",
+    "source_ids": {
+      "pulselive": "ba579548-f026-402b-a607-38db5317d33f"
+    }
+  },
+  "person:cal-crutchlow": {
+    "country": "GB",
+    "id": "person:cal-crutchlow",
+    "name": "Cal Crutchlow",
+    "number": "35",
+    "source_ids": {
+      "pulselive": "c2e99a2c-ec5b-4757-8728-ed3254ebbeee"
+    }
+  },
+  "person:diogo-moreira": {
+    "country": "BR",
+    "id": "person:diogo-moreira",
+    "name": "Diogo Moreira",
+    "number": "11",
+    "source_ids": {
+      "pulselive": "3c7598e5-12ec-4e19-9311-1c0e9a017cbe"
+    }
+  },
+  "person:enea-bastianini": {
+    "country": "IT",
+    "id": "person:enea-bastianini",
+    "name": "Enea Bastianini",
+    "number": "23",
+    "source_ids": {
+      "pulselive": "ff225c9d-64a2-43ac-a70e-62cf385a85a1"
+    }
+  },
+  "person:fabio-di-giannantonio": {
+    "country": "IT",
+    "id": "person:fabio-di-giannantonio",
+    "name": "Fabio Di Giannantonio",
+    "number": "49",
+    "source_ids": {
+      "pulselive": "6c33de41-f014-4f17-8dc9-e6f36e61026a"
+    }
+  },
+  "person:fabio-quartararo": {
+    "country": "FR",
+    "id": "person:fabio-quartararo",
+    "name": "Fabio Quartararo",
+    "number": "20",
+    "source_ids": {
+      "pulselive": "fcdd5500-a769-4ff4-8b9e-080d1849ff42"
+    }
+  },
+  "person:fermin-aldeguer": {
+    "country": "ES",
+    "id": "person:fermin-aldeguer",
+    "name": "Fermin Aldeguer",
+    "number": "54",
+    "source_ids": {
+      "pulselive": "2614e0f6-7e02-4076-a746-50f43fe3143c"
+    }
+  },
+  "person:francesco-bagnaia": {
+    "country": "IT",
+    "id": "person:francesco-bagnaia",
+    "name": "Francesco Bagnaia",
+    "number": "63",
+    "source_ids": {
+      "pulselive": "9cb55304-0ac1-401c-beb6-1a4f445018a4"
+    }
+  },
+  "person:franco-morbidelli": {
+    "country": "IT",
+    "id": "person:franco-morbidelli",
+    "name": "Franco Morbidelli",
+    "number": "21",
+    "source_ids": {
+      "pulselive": "a73f8ef2-784f-4f52-8511-1d315fd3a459"
+    }
+  },
+  "person:iker-lecuona": {
+    "country": "ES",
+    "id": "person:iker-lecuona",
+    "name": "Iker Lecuona",
+    "number": "27",
+    "source_ids": {
+      "pulselive": "173da4e6-99bd-4468-b277-cf47f1efd24b"
+    }
+  },
+  "person:jack-miller": {
+    "country": "AU",
+    "id": "person:jack-miller",
+    "name": "Jack Miller",
+    "number": "43",
+    "source_ids": {
+      "pulselive": "6e940243-5167-4cc3-a343-a74337369b94"
+    }
+  },
+  "person:jake-dixon": {
+    "country": "GB",
+    "id": "person:jake-dixon",
+    "name": "Jake Dixon",
+    "number": "96",
+    "source_ids": {
+      "pulselive": "6cbb2071-121c-4407-9966-1a16cacbf970"
+    }
+  },
+  "person:joan-mir": {
+    "country": "ES",
+    "id": "person:joan-mir",
+    "name": "Joan Mir",
+    "number": "36",
+    "source_ids": {
+      "pulselive": "9a441928-d1af-452d-afce-fa028c044932"
+    }
+  },
+  "person:johann-zarco": {
+    "country": "FR",
+    "id": "person:johann-zarco",
+    "name": "Johann Zarco",
+    "number": "5",
+    "source_ids": {
+      "pulselive": "487440af-cfa9-478a-903b-4e893ee18d3a"
+    }
+  },
+  "person:jonas-folger": {
+    "country": "DE",
+    "id": "person:jonas-folger",
+    "name": "Jonas Folger",
+    "number": "94",
+    "source_ids": {
+      "pulselive": "14ca9be2-6d69-4a70-b224-ea44b791638c"
+    }
+  },
+  "person:jorge-martin": {
+    "country": "ES",
+    "id": "person:jorge-martin",
+    "name": "Jorge Martin",
+    "number": "89",
+    "source_ids": {
+      "pulselive": "5cbd7eb6-ccfc-4b9f-aad1-ede25d394f7b"
+    }
+  },
+  "person:lorenzo-savadori": {
+    "country": "IT",
+    "id": "person:lorenzo-savadori",
+    "name": "Lorenzo Savadori",
+    "number": "32",
+    "source_ids": {
+      "pulselive": "0c9405ff-e879-498c-964d-b39409361a6c"
+    }
+  },
+  "person:luca-marini": {
+    "country": "IT",
+    "id": "person:luca-marini",
+    "name": "Luca Marini",
+    "number": "10",
+    "source_ids": {
+      "pulselive": "7b0687b0-90bd-4ad6-b157-8c66fb8a93cf"
+    }
+  },
+  "person:marc-marquez": {
+    "country": "ES",
+    "id": "person:marc-marquez",
+    "name": "Marc Marquez",
+    "number": "93",
+    "source_ids": {
+      "pulselive": "f55b433d-38b8-4d1d-bb3a-a709c82a0260"
+    }
+  },
+  "person:marco-bezzecchi": {
+    "country": "IT",
+    "id": "person:marco-bezzecchi",
+    "name": "Marco Bezzecchi",
+    "number": "72",
+    "source_ids": {
+      "pulselive": "ab06dbae-7d6e-47c3-b63f-b7ac6b7d3bcd"
+    }
+  },
+  "person:maverick-vinales": {
+    "country": "ES",
+    "id": "person:maverick-vinales",
+    "name": "Maverick Viñales",
+    "number": "12",
+    "source_ids": {
+      "pulselive": "66ee98b2-239c-487f-8913-aab8493ce280"
+    }
+  },
+  "person:michele-pirro": {
+    "country": "IT",
+    "id": "person:michele-pirro",
+    "name": "Michele Pirro",
+    "number": "51",
+    "source_ids": {
+      "pulselive": "eed93130-03ac-4f5d-9d2e-b207ab47154e"
+    }
+  },
+  "person:pedro-acosta": {
+    "country": "ES",
+    "id": "person:pedro-acosta",
+    "name": "Pedro Acosta",
+    "number": "37",
+    "source_ids": {
+      "pulselive": "a6108385-dd4c-490d-b02e-542ed0275f79"
+    }
+  },
+  "person:pol-espargaro": {
+    "country": "ES",
+    "id": "person:pol-espargaro",
+    "name": "Pol Espargaro",
+    "number": "44",
+    "source_ids": {
+      "pulselive": "40c19361-abe5-46e8-bed9-b3fa648dd7ac"
+    }
+  },
+  "person:raul-fernandez": {
+    "country": "ES",
+    "id": "person:raul-fernandez",
+    "name": "Raul Fernandez",
+    "number": "25",
+    "source_ids": {
+      "pulselive": "58448742-f520-466a-a1a1-bf3286cce9c3"
+    }
+  },
+  "person:somkiat-chantra": {
+    "country": "TH",
+    "id": "person:somkiat-chantra",
+    "name": "Somkiat Chantra",
+    "number": "15",
+    "source_ids": {
+      "pulselive": "a463fc7c-ee5b-4fa8-9229-b041a8637051"
+    }
+  },
+  "person:takaaki-nakagami": {
+    "country": "JP",
+    "id": "person:takaaki-nakagami",
+    "name": "Takaaki Nakagami",
+    "number": "30",
+    "source_ids": {
+      "pulselive": "201ae7a4-0dc7-4191-be71-d91ac0330090"
+    }
+  },
+  "person:toprak-razgatlioglu": {
+    "country": "TR",
+    "id": "person:toprak-razgatlioglu",
+    "name": "Toprak Razgatlioglu",
+    "number": "7",
+    "source_ids": {
+      "pulselive": "24c03c0c-b2d9-4959-99e0-017214043604"
+    }
+  }
+}

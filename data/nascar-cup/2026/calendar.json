@@ -1,0 +1,1882 @@
+[
+  {
+    "circuit": "Bowman Gray Stadium",
+    "country": "United States",
+    "counts_for_championship": false,
+    "end_date": "2026-02-04",
+    "extra": {
+      "date_scheduled": "2026-02-01T20:00:00",
+      "laps": 200,
+      "playoff_round": 0,
+      "rescheduled_from": "2026-02-01T20:00:00",
+      "source_race_id": 5593
+    },
+    "key": "nascar-cup:2026:x5593",
+    "name": "Cook Out Clash at Bowman Gray",
+    "round": null,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:x5593:qualifying1",
+        "name": "Practice / Qualifying ",
+        "number": null,
+        "start_utc": "2026-02-04T18:30:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:x5593:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-02-04T23:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-02-04",
+    "status": "finished"
+  },
+  {
+    "circuit": "Daytona International Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-02-15",
+    "extra": {
+      "date_scheduled": "2026-02-15T13:30:00",
+      "laps": 200,
+      "playoff_round": 0,
+      "source_race_id": 5596
+    },
+    "key": "nascar-cup:2026:01",
+    "name": "DAYTONA 500",
+    "round": 1,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:01:qualifying1",
+        "name": "Random Drawing (Qualifying Lineup)",
+        "number": null,
+        "start_utc": "2026-02-10T21:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:01:practice1",
+        "name": "Practice 1",
+        "number": null,
+        "start_utc": "2026-02-11T15:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:01:qualifying2",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-02-12T01:15:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:01:practice2",
+        "name": "Practice 2",
+        "number": null,
+        "start_utc": "2026-02-13T22:35:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:01:practice3",
+        "name": "Practice 3",
+        "number": null,
+        "start_utc": "2026-02-14T20:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:01:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-02-15T18:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-02-10",
+    "status": "finished"
+  },
+  {
+    "circuit": "Daytona International Speedway",
+    "country": "United States",
+    "counts_for_championship": false,
+    "end_date": "2026-02-12",
+    "extra": {
+      "date_scheduled": "2026-02-12T19:00:00",
+      "laps": 60,
+      "playoff_round": 0,
+      "source_race_id": 5594
+    },
+    "key": "nascar-cup:2026:x5594",
+    "name": "America 250 Florida Duel at DAYTONA",
+    "round": null,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:x5594:qualifying1",
+        "name": "Qualifying Race 1",
+        "number": null,
+        "start_utc": "2026-02-13T00:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "time_tbc": true
+        },
+        "key": "nascar-cup:2026:x5594:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": null,
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-02-12",
+    "status": "finished"
+  },
+  {
+    "circuit": "Daytona International Speedway",
+    "country": "United States",
+    "counts_for_championship": false,
+    "end_date": "2026-02-12",
+    "extra": {
+      "date_scheduled": "2026-02-12T20:45:00",
+      "laps": 60,
+      "playoff_round": 0,
+      "source_race_id": 5595
+    },
+    "key": "nascar-cup:2026:x5595",
+    "name": "America 250 Florida Duel at DAYTONA",
+    "round": null,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:x5595:qualifying1",
+        "name": "Qualifying Race 2",
+        "number": null,
+        "start_utc": "2026-02-13T01:45:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {
+          "time_tbc": true
+        },
+        "key": "nascar-cup:2026:x5595:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": null,
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-02-12",
+    "status": "finished"
+  },
+  {
+    "circuit": "Atlanta Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-02-22",
+    "extra": {
+      "date_scheduled": "2026-02-22T15:00:00",
+      "laps": 260,
+      "playoff_round": 0,
+      "source_race_id": 5597
+    },
+    "key": "nascar-cup:2026:02",
+    "name": "Autotrader 400",
+    "round": 2,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:02:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-02-21T16:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:02:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-02-22T20:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-02-21",
+    "status": "finished"
+  },
+  {
+    "circuit": "Circuit of The Americas",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-03-01",
+    "extra": {
+      "date_scheduled": "2026-03-01T15:30:00",
+      "laps": 95,
+      "playoff_round": 0,
+      "source_race_id": 5598
+    },
+    "key": "nascar-cup:2026:03",
+    "name": "DuraMAX Texas Grand Prix Powered by RelaDyne",
+    "round": 3,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:03:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-02-28T15:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:03:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-02-28T16:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:03:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-01T20:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-02-28",
+    "status": "finished"
+  },
+  {
+    "circuit": "Phoenix Raceway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-03-08",
+    "extra": {
+      "date_scheduled": "2026-03-08T15:30:00",
+      "laps": 312,
+      "playoff_round": 0,
+      "source_race_id": 5599
+    },
+    "key": "nascar-cup:2026:04",
+    "name": "Straight Talk Wireless 500",
+    "round": 4,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:04:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-03-07T17:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:04:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-03-07T18:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:04:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-08T19:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-03-07",
+    "status": "finished"
+  },
+  {
+    "circuit": "Las Vegas Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-03-15",
+    "extra": {
+      "date_scheduled": "2026-03-15T16:00:00",
+      "laps": 267,
+      "playoff_round": 0,
+      "source_race_id": 5600
+    },
+    "key": "nascar-cup:2026:05",
+    "name": "Pennzoil 400 presented by Jiffy Lube",
+    "round": 5,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:05:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-03-14T18:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:05:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-03-14T19:40:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:05:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-15T20:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-03-14",
+    "status": "finished"
+  },
+  {
+    "circuit": "Darlington Raceway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-03-22",
+    "extra": {
+      "date_scheduled": "2026-03-22T15:00:00",
+      "laps": 293,
+      "playoff_round": 0,
+      "source_race_id": 5603
+    },
+    "key": "nascar-cup:2026:06",
+    "name": "Goodyear 400",
+    "round": 6,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:06:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-03-21T18:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:06:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-03-21T19:40:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:06:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-22T19:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-03-21",
+    "status": "finished"
+  },
+  {
+    "circuit": "Martinsville Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-03-29",
+    "extra": {
+      "date_scheduled": "2026-03-29T15:30:00",
+      "laps": 400,
+      "playoff_round": 0,
+      "source_race_id": 5602
+    },
+    "key": "nascar-cup:2026:07",
+    "name": "Cook Out 400",
+    "round": 7,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:07:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-03-28T16:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:07:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-03-28T17:40:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:07:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-29T19:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-03-28",
+    "status": "finished"
+  },
+  {
+    "circuit": "Bristol Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-04-12",
+    "extra": {
+      "date_scheduled": "2026-04-12T15:00:00",
+      "laps": 500,
+      "playoff_round": 0,
+      "source_race_id": 5604
+    },
+    "key": "nascar-cup:2026:08",
+    "name": "Food City 500",
+    "round": 8,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:08:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-04-11T20:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:08:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-04-11T21:40:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:08:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-04-12T19:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-04-11",
+    "status": "finished"
+  },
+  {
+    "circuit": "Kansas Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-04-19",
+    "extra": {
+      "date_scheduled": "2026-04-19T14:00:00",
+      "laps": 267,
+      "playoff_round": 0,
+      "source_race_id": 5607
+    },
+    "key": "nascar-cup:2026:09",
+    "name": "AdventHealth 400",
+    "round": 9,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:09:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-04-18T20:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:09:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-04-18T21:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:09:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-04-19T18:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-04-18",
+    "status": "finished"
+  },
+  {
+    "circuit": "Talladega Superspeedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-04-26",
+    "extra": {
+      "date_scheduled": "2026-04-26T15:00:00",
+      "laps": 188,
+      "playoff_round": 0,
+      "source_race_id": 5605
+    },
+    "key": "nascar-cup:2026:10",
+    "name": "Jack Link's 500",
+    "round": 10,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:10:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-04-25T14:30:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:10:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-04-26T19:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-04-25",
+    "status": "finished"
+  },
+  {
+    "circuit": "Texas Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-05-03",
+    "extra": {
+      "date_scheduled": "2026-05-03T15:30:00",
+      "laps": 267,
+      "playoff_round": 0,
+      "source_race_id": 5606
+    },
+    "key": "nascar-cup:2026:11",
+    "name": "Würth 400 presented by LIQUI MOLY",
+    "round": 11,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:11:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-02T16:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:11:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-05-02T17:40:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:11:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-03T19:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-02",
+    "status": "finished"
+  },
+  {
+    "circuit": "Watkins Glen International",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-05-10",
+    "extra": {
+      "date_scheduled": "2026-05-10T15:00:00",
+      "laps": 100,
+      "playoff_round": 0,
+      "source_race_id": 5621
+    },
+    "key": "nascar-cup:2026:12",
+    "name": "Go Bowling at The Glen",
+    "round": 12,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:12:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-09T17:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:12:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-05-09T18:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:12:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-10T19:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-09",
+    "status": "finished"
+  },
+  {
+    "circuit": "Dover Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": false,
+    "end_date": "2026-05-17",
+    "extra": {
+      "date_scheduled": "2026-05-17T13:00:00",
+      "laps": 350,
+      "playoff_round": 0,
+      "source_race_id": 5609
+    },
+    "key": "nascar-cup:2026:x5609",
+    "name": "NASCAR All-Star Race",
+    "round": null,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:x5609:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-15T19:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:x5609:qualifying1",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-05-16T16:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:x5609:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-17T17:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-15",
+    "status": "finished"
+  },
+  {
+    "circuit": "Charlotte Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-05-24",
+    "extra": {
+      "date_scheduled": "2026-05-24T18:00:00",
+      "laps": 400,
+      "playoff_round": 0,
+      "source_race_id": 5610
+    },
+    "key": "nascar-cup:2026:13",
+    "name": "Coca-Cola 600",
+    "round": 13,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:13:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-23T18:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:13:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-05-23T18:40:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:13:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-24T22:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-23",
+    "status": "finished"
+  },
+  {
+    "circuit": "Nashville Superspeedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-05-31",
+    "extra": {
+      "date_scheduled": "2026-05-31T19:00:00",
+      "laps": 300,
+      "playoff_round": 0,
+      "source_race_id": 5611
+    },
+    "key": "nascar-cup:2026:14",
+    "name": "Cracker Barrel 400",
+    "round": 14,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:14:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-30T21:40:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:14:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-05-30T21:40:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:14:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-31T23:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-30",
+    "status": "finished"
+  },
+  {
+    "circuit": "Michigan International Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-06-07",
+    "extra": {
+      "date_scheduled": "2026-06-07T15:00:00",
+      "laps": 200,
+      "playoff_round": 0,
+      "source_race_id": 5612
+    },
+    "key": "nascar-cup:2026:15",
+    "name": "FireKeepers Casino 400",
+    "round": 15,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:15:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-06-06T21:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:15:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-06-06T22:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:15:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-07T19:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-06",
+    "status": "finished"
+  },
+  {
+    "circuit": "Pocono Raceway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-06-14",
+    "extra": {
+      "date_scheduled": "2026-06-14T13:00:00",
+      "laps": 160,
+      "playoff_round": 0,
+      "source_race_id": 5614
+    },
+    "key": "nascar-cup:2026:16",
+    "name": "Great American Getaway 400 presented by VISITPA",
+    "round": 16,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:16:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-06-13T17:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:16:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-06-13T18:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:16:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-14T17:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-13",
+    "status": "finished"
+  },
+  {
+    "circuit": "San Diego Street Course",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-06-21",
+    "extra": {
+      "date_scheduled": "2026-06-21T16:00:00",
+      "laps": 75,
+      "playoff_round": 0,
+      "source_race_id": 5613
+    },
+    "key": "nascar-cup:2026:17",
+    "name": "Anduril 250",
+    "round": 17,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:17:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-06-19T21:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:17:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-06-20T18:30:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:17:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-21T20:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-19",
+    "status": "finished"
+  },
+  {
+    "circuit": "Sonoma Raceway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-06-28",
+    "extra": {
+      "date_scheduled": "2026-06-28T15:30:00",
+      "laps": 110,
+      "playoff_round": 0,
+      "source_race_id": 5617
+    },
+    "key": "nascar-cup:2026:18",
+    "name": "Toyota / Save Mart 350",
+    "round": 18,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:18:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-06-27T18:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:18:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-06-27T19:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:18:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-28T19:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-27",
+    "status": "finished"
+  },
+  {
+    "circuit": "Chicagoland Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-07-05",
+    "extra": {
+      "date_scheduled": "2026-07-05T18:00:00",
+      "laps": 267,
+      "playoff_round": 0,
+      "source_race_id": 5616
+    },
+    "key": "nascar-cup:2026:19",
+    "name": "eero 400",
+    "round": 19,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:19:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-07-03T22:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:19:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-07-04T19:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:19:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-07-05T22:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-07-03",
+    "status": "finished"
+  },
+  {
+    "circuit": "Atlanta Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-07-12",
+    "extra": {
+      "date_scheduled": "2026-07-12T19:00:00",
+      "laps": 260,
+      "playoff_round": 0,
+      "source_race_id": 5615
+    },
+    "key": "nascar-cup:2026:20",
+    "name": "Quaker State 400 Available at Walmart",
+    "round": 20,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:20:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-07-11T20:30:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:20:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-07-12T23:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-07-11",
+    "status": "finished"
+  },
+  {
+    "circuit": "North Wilkesboro Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-07-19",
+    "extra": {
+      "date_scheduled": "2026-07-19T19:00:00",
+      "laps": 450,
+      "playoff_round": 0,
+      "source_race_id": 5618
+    },
+    "key": "nascar-cup:2026:21",
+    "name": "Window World 450",
+    "round": 21,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:21:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-07-18T22:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:21:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-07-18T22:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:21:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-07-19T23:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-07-18",
+    "status": "finished"
+  },
+  {
+    "circuit": "Indianapolis Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-07-26",
+    "extra": {
+      "date_scheduled": "2026-07-26T14:00:00",
+      "laps": 160,
+      "playoff_round": 0,
+      "source_race_id": 5619
+    },
+    "key": "nascar-cup:2026:22",
+    "name": "Brickyard 400 presented by PPG",
+    "round": 22,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:22:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-07-24T17:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:22:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-07-25T17:30:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:22:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-07-26T18:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-07-24",
+    "status": "finished"
+  },
+  {
+    "circuit": "Iowa Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-08-09",
+    "extra": {
+      "date_scheduled": "2026-08-09T15:30:00",
+      "laps": 350,
+      "playoff_round": 0,
+      "source_race_id": 5620
+    },
+    "key": "nascar-cup:2026:23",
+    "name": "Iowa Corn 350 Powered by Ethanol",
+    "round": 23,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:23:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-08-08T18:05:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:23:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-08-08T19:10:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:23:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-08-09T19:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-08-08",
+    "status": "finished"
+  },
+  {
+    "circuit": "Richmond Raceway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-08-15",
+    "extra": {
+      "date_scheduled": "2026-08-15T19:00:00",
+      "laps": 400,
+      "playoff_round": 0,
+      "source_race_id": 5622
+    },
+    "key": "nascar-cup:2026:24",
+    "name": "Cook Out 400",
+    "round": 24,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:24:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-08-14T19:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:24:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-08-14T20:40:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:24:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-08-15T23:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-08-14",
+    "status": "finished"
+  },
+  {
+    "circuit": "New Hampshire Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-08-23",
+    "extra": {
+      "date_scheduled": "2026-08-23T14:00:00",
+      "laps": 301,
+      "playoff_round": 0,
+      "source_race_id": 5627
+    },
+    "key": "nascar-cup:2026:25",
+    "name": "Dollar Tree 301",
+    "round": 25,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:25:practice1",
+        "name": "Practice (Impound)",
+        "number": null,
+        "start_utc": "2026-08-22T14:35:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:25:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-08-22T15:40:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:25:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-08-23T18:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-08-22",
+    "status": "finished"
+  },
+  {
+    "circuit": "Daytona International Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-08-29",
+    "extra": {
+      "date_scheduled": "2026-08-29T19:30:00",
+      "laps": 160,
+      "playoff_round": 0,
+      "source_race_id": 5623
+    },
+    "key": "nascar-cup:2026:26",
+    "name": "Coke Zero Sugar 400",
+    "round": 26,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:26:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-08-28T21:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:26:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-08-29T23:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-08-28",
+    "status": "finished"
+  },
+  {
+    "circuit": "Darlington Raceway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-09-06",
+    "extra": {
+      "date_scheduled": "2026-09-06T17:00:00",
+      "laps": 367,
+      "playoff_round": 1,
+      "source_race_id": 5624
+    },
+    "key": "nascar-cup:2026:27",
+    "name": "Cook Out Southern 500",
+    "round": 27,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:27:practice1",
+        "name": "Practice (Impound)",
+        "number": null,
+        "start_utc": "2026-09-05T20:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:27:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-09-05T21:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:27:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-09-06T21:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-09-05",
+    "status": "finished"
+  },
+  {
+    "circuit": "World Wide Technology Raceway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-09-13",
+    "extra": {
+      "date_scheduled": "2026-09-13T15:00:00",
+      "laps": 240,
+      "playoff_round": 1,
+      "source_race_id": 5625
+    },
+    "key": "nascar-cup:2026:28",
+    "name": "Enjoy Illinois 300",
+    "round": 28,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:28:practice1",
+        "name": "Practice (Impound)",
+        "number": null,
+        "start_utc": "2026-09-12T19:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:28:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-09-12T20:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:28:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-09-13T19:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-09-12",
+    "status": "finished"
+  },
+  {
+    "circuit": "Bristol Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-09-19",
+    "extra": {
+      "date_scheduled": "2026-09-19T19:30:00",
+      "laps": 500,
+      "playoff_round": 1,
+      "source_race_id": 5626
+    },
+    "key": "nascar-cup:2026:29",
+    "name": "Bass Pro Shops Night Race",
+    "round": 29,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:29:practice1",
+        "name": "Practice (Impound)",
+        "number": null,
+        "start_utc": "2026-09-18T20:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:29:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-09-18T21:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:29:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-09-19T23:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-09-18",
+    "status": "finished"
+  },
+  {
+    "circuit": "Kansas Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-09-27",
+    "extra": {
+      "date_scheduled": "2026-09-27T15:00:00",
+      "laps": 267,
+      "playoff_round": 1,
+      "source_race_id": 5628
+    },
+    "key": "nascar-cup:2026:30",
+    "name": "Hollywood Casino 400 ",
+    "round": 30,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:30:practice1",
+        "name": "Practice (Impound)",
+        "number": null,
+        "start_utc": "2026-09-26T14:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:30:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-09-26T15:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:30:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-09-27T19:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-09-26",
+    "status": "finished"
+  },
+  {
+    "circuit": "Las Vegas Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-10-04",
+    "extra": {
+      "date_scheduled": "2026-10-04T17:30:00",
+      "laps": 267,
+      "playoff_round": 1,
+      "source_race_id": 5630
+    },
+    "key": "nascar-cup:2026:31",
+    "name": "South Point 400",
+    "round": 31,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:31:practice1",
+        "name": "Practice (Impound)",
+        "number": null,
+        "start_utc": "2026-10-03T20:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:31:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-10-03T21:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:31:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-04T21:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-03",
+    "status": "finished"
+  },
+  {
+    "circuit": "Charlotte Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-10-11",
+    "extra": {
+      "date_scheduled": "2026-10-11T15:00:00",
+      "laps": 267,
+      "playoff_round": 1,
+      "source_race_id": 5629
+    },
+    "key": "nascar-cup:2026:32",
+    "name": "Bank of America 400",
+    "round": 32,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:32:practice1",
+        "name": "Practice (Impound)",
+        "number": null,
+        "start_utc": "2026-10-10T15:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:32:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-10-10T16:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:32:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-11T19:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-10",
+    "status": "finished"
+  },
+  {
+    "circuit": "Phoenix Raceway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-10-18",
+    "extra": {
+      "date_scheduled": "2026-10-18T15:00:00",
+      "laps": 312,
+      "playoff_round": 1,
+      "source_race_id": 5633
+    },
+    "key": "nascar-cup:2026:33",
+    "name": "Freeway Insurance 500",
+    "round": 33,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:33:practice1",
+        "name": "Practice (Impound)",
+        "number": null,
+        "start_utc": "2026-10-17T20:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:33:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-10-17T21:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:33:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-18T19:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-17",
+    "status": "finished"
+  },
+  {
+    "circuit": "Talladega Superspeedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-10-25",
+    "extra": {
+      "date_scheduled": "2026-10-25T14:00:00",
+      "laps": 188,
+      "playoff_round": 1,
+      "source_race_id": 5631
+    },
+    "key": "nascar-cup:2026:34",
+    "name": "YellaWood 500",
+    "round": 34,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:34:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-10-24T17:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:34:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-25T18:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-24",
+    "status": "finished"
+  },
+  {
+    "circuit": "Martinsville Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-11-01",
+    "extra": {
+      "date_scheduled": "2026-11-01T14:00:00",
+      "laps": 500,
+      "playoff_round": 1,
+      "source_race_id": 5632
+    },
+    "key": "nascar-cup:2026:35",
+    "name": "Xfinity 500",
+    "round": 35,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:35:practice1",
+        "name": "Practice (Impound)",
+        "number": null,
+        "start_utc": "2026-10-31T17:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:35:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-10-31T18:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:35:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-11-01T19:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-31",
+    "status": "finished"
+  },
+  {
+    "circuit": "Homestead-Miami Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-11-08",
+    "extra": {
+      "date_scheduled": "2026-11-08T15:00:00",
+      "laps": 267,
+      "playoff_round": 1,
+      "source_race_id": 5601
+    },
+    "key": "nascar-cup:2026:36",
+    "name": "NASCAR Cup Series Championship Race",
+    "round": 36,
+    "season": "2026",
+    "series": "nascar-cup",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:36:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-11-06T22:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:36:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-11-07T19:30:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-cup:2026:36:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-11-08T20:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-11-06",
+    "status": "finished"
+  }
+]

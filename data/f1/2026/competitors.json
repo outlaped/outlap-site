@@ -1,0 +1,227 @@
+{
+  "person:alexander-albon": {
+    "country": "Thai",
+    "id": "person:alexander-albon",
+    "name": "Alexander Albon",
+    "number": "23",
+    "source_ids": {
+      "jolpica": "albon"
+    }
+  },
+  "person:andrea-kimi-antonelli": {
+    "country": "Italian",
+    "id": "person:andrea-kimi-antonelli",
+    "name": "Andrea Kimi Antonelli",
+    "number": "12",
+    "source_ids": {
+      "jolpica": "antonelli"
+    }
+  },
+  "person:arvid-lindblad": {
+    "country": "British",
+    "id": "person:arvid-lindblad",
+    "name": "Arvid Lindblad",
+    "number": "41",
+    "source_ids": {
+      "jolpica": "arvid_lindblad"
+    }
+  },
+  "person:carlos-sainz": {
+    "country": "Spanish",
+    "id": "person:carlos-sainz",
+    "name": "Carlos Sainz",
+    "number": "55",
+    "source_ids": {
+      "jolpica": "sainz"
+    }
+  },
+  "person:charles-leclerc": {
+    "country": "Monegasque",
+    "id": "person:charles-leclerc",
+    "name": "Charles Leclerc",
+    "number": "16",
+    "source_ids": {
+      "jolpica": "leclerc"
+    }
+  },
+  "person:esteban-ocon": {
+    "country": "French",
+    "id": "person:esteban-ocon",
+    "name": "Esteban Ocon",
+    "number": "31",
+    "source_ids": {
+      "jolpica": "ocon"
+    }
+  },
+  "person:fernando-alonso": {
+    "country": "Spanish",
+    "id": "person:fernando-alonso",
+    "name": "Fernando Alonso",
+    "number": "14",
+    "source_ids": {
+      "jolpica": "alonso"
+    }
+  },
+  "person:franco-colapinto": {
+    "country": "Argentine",
+    "id": "person:franco-colapinto",
+    "name": "Franco Colapinto",
+    "number": "43",
+    "source_ids": {
+      "jolpica": "colapinto"
+    }
+  },
+  "person:gabriel-bortoleto": {
+    "country": "Brazilian",
+    "id": "person:gabriel-bortoleto",
+    "name": "Gabriel Bortoleto",
+    "number": "5",
+    "source_ids": {
+      "jolpica": "bortoleto"
+    }
+  },
+  "person:george-russell": {
+    "country": "British",
+    "id": "person:george-russell",
+    "name": "George Russell",
+    "number": "63",
+    "source_ids": {
+      "jolpica": "russell"
+    }
+  },
+  "person:isack-hadjar": {
+    "country": "French",
+    "id": "person:isack-hadjar",
+    "name": "Isack Hadjar",
+    "number": "6",
+    "source_ids": {
+      "jolpica": "hadjar"
+    }
+  },
+  "person:lance-stroll": {
+    "country": "Canadian",
+    "id": "person:lance-stroll",
+    "name": "Lance Stroll",
+    "number": "18",
+    "source_ids": {
+      "jolpica": "stroll"
+    }
+  },
+  "person:lando-norris": {
+    "country": "British",
+    "id": "person:lando-norris",
+    "name": "Lando Norris",
+    "number": "1",
+    "source_ids": {
+      "jolpica": "norris"
+    }
+  },
+  "person:lewis-hamilton": {
+    "country": "British",
+    "id": "person:lewis-hamilton",
+    "name": "Lewis Hamilton",
+    "number": "44",
+    "source_ids": {
+      "jolpica": "hamilton"
+    }
+  },
+  "person:liam-lawson": {
+    "country": "New Zealander",
+    "id": "person:liam-lawson",
+    "name": "Liam Lawson",
+    "number": "30",
+    "source_ids": {
+      "jolpica": "lawson"
+    }
+  },
+  "person:max-verstappen": {
+    "country": "Dutch",
+    "id": "person:max-verstappen",
+    "name": "Max Verstappen",
+    "number": "3",
+    "source_ids": {
+      "jolpica": "max_verstappen"
+    }
+  },
+  "person:nico-hulkenberg": {
+    "country": "German",
+    "id": "person:nico-hulkenberg",
+    "name": "Nico Hülkenberg",
+    "number": "27",
+    "source_ids": {
+      "jolpica": "hulkenberg"
+    }
+  },
+  "person:oliver-bearman": {
+    "country": "British",
+    "id": "person:oliver-bearman",
+    "name": "Oliver Bearman",
+    "number": "87",
+    "source_ids": {
+      "jolpica": "bearman"
+    }
+  },
+  "person:oscar-piastri": {
+    "country": "Australian",
+    "id": "person:oscar-piastri",
+    "name": "Oscar Piastri",
+    "number": "81",
+    "source_ids": {
+      "jolpica": "piastri"
+    }
+  },
+  "person:pierre-gasly": {
+    "country": "French",
+    "id": "person:pierre-gasly",
+    "name": "Pierre Gasly",
+    "number": "10",
+    "source_ids": {
+      "jolpica": "gasly"
+    }
+  },
+  "person:rafael-camara": {
+    "country": "Brazilian",
+    "id": "person:rafael-camara",
+    "name": "Rafael Camara",
+    "number": "51",
+    "source_ids": {
+      "jolpica": "rafael_camara"
+    }
+  },
+  "person:ryo-hirakawa": {
+    "country": "Japanese",
+    "id": "person:ryo-hirakawa",
+    "name": "Ryo Hirakawa",
+    "number": "50",
+    "source_ids": {
+      "jolpica": "ryo_hirakawa"
+    }
+  },
+  "person:sergio-perez": {
+    "country": "Mexican",
+    "id": "person:sergio-perez",
+    "name": "Sergio Pérez",
+    "number": "11",
+    "source_ids": {
+      "jolpica": "perez"
+    }
+  },
+  "person:valtteri-bottas": {
+    "country": "Finnish",
+    "id": "person:valtteri-bottas",
+    "name": "Valtteri Bottas",
+    "number": "77",
+    "source_ids": {
+      "jolpica": "bottas"
+    }
+  },
+  "person:yuki-tsunoda": {
+    "country": "Japanese",
+    "id": "person:yuki-tsunoda",
+    "name": "Yuki Tsunoda",
+    "number": "22",
+    "source_ids": {
+      "jolpica": "tsunoda"
+    }
+  }
+}

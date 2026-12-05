@@ -1,0 +1,58 @@
+{
+  "f1": {
+    "coverage": "full",
+    "family": "fia-single-seaters",
+    "name": "Formula 1",
+    "seasons": [
+      "2026"
+    ]
+  },
+  "moto2": {
+    "coverage": "calendar",
+    "family": "motogp",
+    "name": "Moto2",
+    "seasons": [
+      "2026"
+    ]
+  },
+  "moto3": {
+    "coverage": "calendar",
+    "family": "motogp",
+    "name": "Moto3",
+    "seasons": [
+      "2026"
+    ]
+  },
+  "motogp": {
+    "coverage": "full",
+    "family": "motogp",
+    "name": "MotoGP",
+    "seasons": [
+      "2026"
+    ]
+  },
+  "nascar-cup": {
+    "coverage": "full",
+    "family": "nascar",
+    "name": "NASCAR Cup Series",
+    "seasons": [
+      "2026"
+    ]
+  },
+  "nascar-oreilly": {
+    "coverage": "calendar",
+    "family": "nascar",
+    "name": "NASCAR O'Reilly Series",
+    "seasons": [
+      "2026"
+    ]
+  },
+  "nascar-truck": {
+    "coverage": "calendar",
+    "family": "nascar",
+    "name": "NASCAR Truck Series",
+    "seasons": [
+      "2026"
+    ]
+  }
+}

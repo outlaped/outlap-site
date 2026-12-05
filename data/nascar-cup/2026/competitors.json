@@ -1,0 +1,524 @@
+{
+  "person:aj-allmendinger": {
+    "country": null,
+    "id": "person:aj-allmendinger",
+    "name": "AJ Allmendinger",
+    "number": "16",
+    "source_ids": {
+      "nascar": "3774"
+    }
+  },
+  "person:alex-bowman": {
+    "country": null,
+    "id": "person:alex-bowman",
+    "name": "Alex Bowman",
+    "number": "48",
+    "source_ids": {
+      "nascar": "4045"
+    }
+  },
+  "person:anthony-alfredo": {
+    "country": null,
+    "id": "person:anthony-alfredo",
+    "name": "Anthony Alfredo",
+    "number": "62",
+    "source_ids": {
+      "nascar": "4301"
+    }
+  },
+  "person:austin-cindric": {
+    "country": null,
+    "id": "person:austin-cindric",
+    "name": "Austin Cindric",
+    "number": "2",
+    "source_ids": {
+      "nascar": "4180"
+    }
+  },
+  "person:austin-dillon": {
+    "country": null,
+    "id": "person:austin-dillon",
+    "name": "Austin Dillon",
+    "number": "3",
+    "source_ids": {
+      "nascar": "3873"
+    }
+  },
+  "person:austin-hill": {
+    "country": null,
+    "id": "person:austin-hill",
+    "name": "Austin Hill",
+    "number": "33",
+    "source_ids": {
+      "nascar": "4133"
+    }
+  },
+  "person:bj-mcleod": {
+    "country": null,
+    "id": "person:bj-mcleod",
+    "name": "BJ McLeod",
+    "number": "78",
+    "source_ids": {
+      "nascar": "3973"
+    }
+  },
+  "person:brad-keselowski": {
+    "country": null,
+    "id": "person:brad-keselowski",
+    "name": "Brad Keselowski",
+    "number": "6",
+    "source_ids": {
+      "nascar": "1816"
+    }
+  },
+  "person:bubba-wallace": {
+    "country": null,
+    "id": "person:bubba-wallace",
+    "name": "Bubba Wallace",
+    "number": "23",
+    "source_ids": {
+      "nascar": "4025"
+    }
+  },
+  "person:burt-myers": {
+    "country": null,
+    "id": "person:burt-myers",
+    "name": "Burt Myers",
+    "number": "50",
+    "source_ids": {
+      "nascar": "3918"
+    }
+  },
+  "person:carson-hocevar": {
+    "country": null,
+    "id": "person:carson-hocevar",
+    "name": "Carson Hocevar",
+    "number": "77",
+    "source_ids": {
+      "nascar": "4326"
+    }
+  },
+  "person:casey-mears": {
+    "country": null,
+    "id": "person:casey-mears",
+    "name": "Casey Mears",
+    "number": "66",
+    "source_ids": {
+      "nascar": "2215"
+    }
+  },
+  "person:chad-finchum": {
+    "country": null,
+    "id": "person:chad-finchum",
+    "name": "Chad Finchum",
+    "number": "66",
+    "source_ids": {
+      "nascar": "4232"
+    }
+  },
+  "person:chandler-smith": {
+    "country": null,
+    "id": "person:chandler-smith",
+    "name": "Chandler Smith",
+    "number": "36",
+    "source_ids": {
+      "nascar": "4312"
+    }
+  },
+  "person:chase-briscoe": {
+    "country": null,
+    "id": "person:chase-briscoe",
+    "name": "Chase Briscoe",
+    "number": "19",
+    "source_ids": {
+      "nascar": "4228"
+    }
+  },
+  "person:chase-elliott": {
+    "country": null,
+    "id": "person:chase-elliott",
+    "name": "Chase Elliott",
+    "number": "9",
+    "source_ids": {
+      "nascar": "4062"
+    }
+  },
+  "person:chris-buescher": {
+    "country": null,
+    "id": "person:chris-buescher",
+    "name": "Chris Buescher",
+    "number": "17",
+    "source_ids": {
+      "nascar": "3989"
+    }
+  },
+  "person:christopher-bell": {
+    "country": null,
+    "id": "person:christopher-bell",
+    "name": "Christopher Bell",
+    "number": "20",
+    "source_ids": {
+      "nascar": "4153"
+    }
+  },
+  "person:cody-ware": {
+    "country": null,
+    "id": "person:cody-ware",
+    "name": "Cody Ware",
+    "number": "51",
+    "source_ids": {
+      "nascar": "4125"
+    }
+  },
+  "person:cole-custer": {
+    "country": null,
+    "id": "person:cole-custer",
+    "name": "Cole Custer",
+    "number": "41",
+    "source_ids": {
+      "nascar": "4104"
+    }
+  },
+  "person:connor-zilisch": {
+    "country": null,
+    "id": "person:connor-zilisch",
+    "name": "Connor Zilisch",
+    "number": "88",
+    "source_ids": {
+      "nascar": "4481"
+    }
+  },
+  "person:corey-heim": {
+    "country": null,
+    "id": "person:corey-heim",
+    "name": "Corey Heim",
+    "number": "67",
+    "source_ids": {
+      "nascar": "4387"
+    }
+  },
+  "person:corey-lajoie": {
+    "country": null,
+    "id": "person:corey-lajoie",
+    "name": "Corey LaJoie",
+    "number": "6",
+    "source_ids": {
+      "nascar": "4096"
+    }
+  },
+  "person:daniel-dye": {
+    "country": null,
+    "id": "person:daniel-dye",
+    "name": "Daniel Dye",
+    "number": "78",
+    "source_ids": {
+      "nascar": "4451"
+    }
+  },
+  "person:daniel-suarez": {
+    "country": null,
+    "id": "person:daniel-suarez",
+    "name": "Daniel Suárez",
+    "number": "7",
+    "source_ids": {
+      "nascar": "4113"
+    }
+  },
+  "person:denny-hamlin": {
+    "country": null,
+    "id": "person:denny-hamlin",
+    "name": "Denny Hamlin",
+    "number": "11",
+    "source_ids": {
+      "nascar": "1361"
+    }
+  },
+  "person:erik-jones": {
+    "country": null,
+    "id": "person:erik-jones",
+    "name": "Erik Jones",
+    "number": "43",
+    "source_ids": {
+      "nascar": "4059"
+    }
+  },
+  "person:gray-gaulding": {
+    "country": null,
+    "id": "person:gray-gaulding",
+    "name": "Gray Gaulding",
+    "number": "66",
+    "source_ids": {
+      "nascar": "4103"
+    }
+  },
+  "person:harrison-burton": {
+    "country": null,
+    "id": "person:harrison-burton",
+    "name": "Harrison Burton",
+    "number": "35",
+    "source_ids": {
+      "nascar": "4217"
+    }
+  },
+  "person:jesse-love": {
+    "country": null,
+    "id": "person:jesse-love",
+    "name": "Jesse Love",
+    "number": "33",
+    "source_ids": {
+      "nascar": "4463"
+    }
+  },
+  "person:jimmie-johnson": {
+    "country": null,
+    "id": "person:jimmie-johnson",
+    "name": "Jimmie Johnson",
+    "number": "84",
+    "source_ids": {
+      "nascar": "1717"
+    }
+  },
+  "person:jj-yeley": {
+    "country": null,
+    "id": "person:jj-yeley",
+    "name": "JJ Yeley",
+    "number": "44",
+    "source_ids": {
+      "nascar": "3669"
+    }
+  },
+  "person:joey-gase": {
+    "country": null,
+    "id": "person:joey-gase",
+    "name": "Joey Gase",
+    "number": "44",
+    "source_ids": {
+      "nascar": "4004"
+    }
+  },
+  "person:joey-logano": {
+    "country": null,
+    "id": "person:joey-logano",
+    "name": "Joey Logano",
+    "number": "22",
+    "source_ids": {
+      "nascar": "3859"
+    }
+  },
+  "person:john-h-nemechek": {
+    "country": null,
+    "id": "person:john-h-nemechek",
+    "name": "John H. Nemechek",
+    "number": "42",
+    "source_ids": {
+      "nascar": "4092"
+    }
+  },
+  "person:josh-berry": {
+    "country": null,
+    "id": "person:josh-berry",
+    "name": "Josh Berry",
+    "number": "21",
+    "source_ids": {
+      "nascar": "4123"
+    }
+  },
+  "person:josh-bilicki": {
+    "country": null,
+    "id": "person:josh-bilicki",
+    "name": "Josh Bilicki",
+    "number": "66",
+    "source_ids": {
+      "nascar": "4213"
+    }
+  },
+  "person:justin-allgaier": {
+    "country": null,
+    "id": "person:justin-allgaier",
+    "name": "Justin Allgaier",
+    "number": "40",
+    "source_ids": {
+      "nascar": "34"
+    }
+  },
+  "person:justin-haley": {
+    "country": null,
+    "id": "person:justin-haley",
+    "name": "Justin Haley",
+    "number": "77",
+    "source_ids": {
+      "nascar": "4172"
+    }
+  },
+  "person:katherine-legge": {
+    "country": null,
+    "id": "person:katherine-legge",
+    "name": "Katherine Legge",
+    "number": "78",
+    "source_ids": {
+      "nascar": "4284"
+    }
+  },
+  "person:kevin-magnussen": {
+    "country": null,
+    "id": "person:kevin-magnussen",
+    "name": "Kevin Magnussen",
+    "number": "91",
+    "source_ids": {
+      "nascar": "4541"
+    }
+  },
+  "person:kyle-busch": {
+    "country": null,
+    "id": "person:kyle-busch",
+    "name": "Kyle Busch",
+    "number": "8",
+    "source_ids": {
+      "nascar": "454"
+    }
+  },
+  "person:kyle-larson": {
+    "country": null,
+    "id": "person:kyle-larson",
+    "name": "Kyle Larson",
+    "number": "5",
+    "source_ids": {
+      "nascar": "4030"
+    }
+  },
+  "person:michael-mcdowell": {
+    "country": null,
+    "id": "person:michael-mcdowell",
+    "name": "Michael McDowell",
+    "number": "71",
+    "source_ids": {
+      "nascar": "3832"
+    }
+  },
+  "person:noah-gragson": {
+    "country": null,
+    "id": "person:noah-gragson",
+    "name": "Noah Gragson",
+    "number": "4",
+    "source_ids": {
+      "nascar": "4224"
+    }
+  },
+  "person:ricky-stenhouse-jr": {
+    "country": null,
+    "id": "person:ricky-stenhouse-jr",
+    "name": "Ricky Stenhouse Jr",
+    "number": "47",
+    "source_ids": {
+      "nascar": "3888"
+    }
+  },
+  "person:riley-herbst": {
+    "country": null,
+    "id": "person:riley-herbst",
+    "name": "Riley Herbst",
+    "number": "35",
+    "source_ids": {
+      "nascar": "4269"
+    }
+  },
+  "person:ross-chastain": {
+    "country": null,
+    "id": "person:ross-chastain",
+    "name": "Ross Chastain",
+    "number": "1",
+    "source_ids": {
+      "nascar": "4001"
+    }
+  },
+  "person:ryan-blaney": {
+    "country": null,
+    "id": "person:ryan-blaney",
+    "name": "Ryan Blaney",
+    "number": "12",
+    "source_ids": {
+      "nascar": "4023"
+    }
+  },
+  "person:ryan-preece": {
+    "country": null,
+    "id": "person:ryan-preece",
+    "name": "Ryan Preece",
+    "number": "60",
+    "source_ids": {
+      "nascar": "4070"
+    }
+  },
+  "person:shane-van-gisbergen": {
+    "country": null,
+    "id": "person:shane-van-gisbergen",
+    "name": "Shane Van Gisbergen",
+    "number": "97",
+    "source_ids": {
+      "nascar": "4469"
+    }
+  },
+  "person:timmy-hill": {
+    "country": null,
+    "id": "person:timmy-hill",
+    "name": "Timmy Hill",
+    "number": "66",
+    "source_ids": {
+      "nascar": "3984"
+    }
+  },
+  "person:todd-gilliland": {
+    "country": null,
+    "id": "person:todd-gilliland",
+    "name": "Todd Gilliland",
+    "number": "34",
+    "source_ids": {
+      "nascar": "4231"
+    }
+  },
+  "person:ty-dillon": {
+    "country": null,
+    "id": "person:ty-dillon",
+    "name": "Ty Dillon",
+    "number": "10",
+    "source_ids": {
+      "nascar": "4013"
+    }
+  },
+  "person:ty-gibbs": {
+    "country": null,
+    "id": "person:ty-gibbs",
+    "name": "Ty Gibbs",
+    "number": "54",
+    "source_ids": {
+      "nascar": "4368"
+    }
+  },
+  "person:tyler-reddick": {
+    "country": null,
+    "id": "person:tyler-reddick",
+    "name": "Tyler Reddick",
+    "number": "45",
+    "source_ids": {
+      "nascar": "4065"
+    }
+  },
+  "person:william-byron": {
+    "country": null,
+    "id": "person:william-byron",
+    "name": "William Byron",
+    "number": "24",
+    "source_ids": {
+      "nascar": "4184"
+    }
+  },
+  "person:zane-smith": {
+    "country": null,
+    "id": "person:zane-smith",
+    "name": "Zane Smith",
+    "number": "38",
+    "source_ids": {
+      "nascar": "4272"
+    }
+  }
+}

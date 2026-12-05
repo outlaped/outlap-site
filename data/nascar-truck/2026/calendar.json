@@ -1,0 +1,1221 @@
+[
+  {
+    "circuit": "Daytona International Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-02-13",
+    "extra": {
+      "date_scheduled": "2026-02-13T19:30:00",
+      "laps": 100,
+      "playoff_round": 0,
+      "source_race_id": 5667
+    },
+    "key": "nascar-truck:2026:01",
+    "name": "Fresh From Florida 250",
+    "round": 1,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:01:qualifying1",
+        "name": "Random Drawing (Qualifying Lineup)",
+        "number": null,
+        "start_utc": "2026-02-12T20:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:01:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-02-12T22:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:01:qualifying2",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-02-13T20:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:01:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-02-14T00:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-02-12",
+    "status": "finished"
+  },
+  {
+    "circuit": "Atlanta Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-02-21",
+    "extra": {
+      "date_scheduled": "2026-02-21T13:30:00",
+      "laps": 135,
+      "playoff_round": 0,
+      "source_race_id": 5668
+    },
+    "key": "nascar-truck:2026:02",
+    "name": "Fr8 Racing 208",
+    "round": 2,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:02:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-02-20T20:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:02:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-02-21T18:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-02-20",
+    "status": "finished"
+  },
+  {
+    "circuit": "Grand Prix of St. Petersburg",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-02-28",
+    "extra": {
+      "date_scheduled": "2026-02-28T12:00:00",
+      "laps": 80,
+      "playoff_round": 0,
+      "source_race_id": 5669
+    },
+    "key": "nascar-truck:2026:03",
+    "name": "OnlyBulls Green Flag 150 at St. Petersburg",
+    "round": 3,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:03:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-02-27T21:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:03:qualifying1",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-02-27T22:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:03:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-02-28T17:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-02-27",
+    "status": "finished"
+  },
+  {
+    "circuit": "Darlington Raceway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-03-20",
+    "extra": {
+      "date_scheduled": "2026-03-20T19:30:00",
+      "laps": 147,
+      "playoff_round": 0,
+      "source_race_id": 5685
+    },
+    "key": "nascar-truck:2026:04",
+    "name": "Buckle Up South Carolina 200",
+    "round": 4,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:04:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-03-20T19:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:04:qualifying1",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-03-20T20:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:04:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-03-20T23:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-03-20",
+    "status": "finished"
+  },
+  {
+    "circuit": "Rockingham Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-04-03",
+    "extra": {
+      "date_scheduled": "2026-04-03T16:30:00",
+      "laps": 200,
+      "playoff_round": 0,
+      "source_race_id": 5673
+    },
+    "key": "nascar-truck:2026:05",
+    "name": "Black's Tire 200",
+    "round": 5,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:05:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-04-03T15:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:05:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-04-03T16:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:05:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-04-03T20:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-04-03",
+    "status": "finished"
+  },
+  {
+    "circuit": "Bristol Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-04-10",
+    "extra": {
+      "date_scheduled": "2026-04-10T19:30:00",
+      "laps": 250,
+      "playoff_round": 0,
+      "source_race_id": 5672
+    },
+    "key": "nascar-truck:2026:06",
+    "name": "Tennessee Army National Guard 250",
+    "round": 6,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:06:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-04-10T19:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:06:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-04-10T20:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:06:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-04-10T23:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-04-10",
+    "status": "finished"
+  },
+  {
+    "circuit": "Texas Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-05-01",
+    "extra": {
+      "date_scheduled": "2026-05-01T20:00:00",
+      "laps": 167,
+      "playoff_round": 0,
+      "source_race_id": 5674
+    },
+    "key": "nascar-truck:2026:07",
+    "name": "SpeedyCash.com 250",
+    "round": 7,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:07:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-01T18:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:07:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-05-01T19:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:07:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-02T00:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-01",
+    "status": "finished"
+  },
+  {
+    "circuit": "Watkins Glen International",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-05-08",
+    "extra": {
+      "date_scheduled": "2026-05-08T16:30:00",
+      "laps": 72,
+      "playoff_round": 0,
+      "source_race_id": 5683
+    },
+    "key": "nascar-truck:2026:08",
+    "name": "Bully Hill Vineyards 176 at The Glen",
+    "round": 8,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:08:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-08T15:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:08:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-05-08T16:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:08:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-08T20:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-08",
+    "status": "finished"
+  },
+  {
+    "circuit": "Dover Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-05-15",
+    "extra": {
+      "date_scheduled": "2026-05-15T17:00:00",
+      "laps": 200,
+      "playoff_round": 0,
+      "source_race_id": 5690
+    },
+    "key": "nascar-truck:2026:09",
+    "name": "ECOSAVE 200",
+    "round": 9,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:09:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-15T16:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:09:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-05-15T17:40:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:09:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-15T21:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-15",
+    "status": "finished"
+  },
+  {
+    "circuit": "Charlotte Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-05-23",
+    "extra": {
+      "date_scheduled": "2026-05-22T19:30:00",
+      "laps": 134,
+      "playoff_round": 0,
+      "rescheduled_from": "2026-05-22T19:30:00",
+      "source_race_id": 5677
+    },
+    "key": "nascar-truck:2026:10",
+    "name": "North Carolina Education Lottery 200",
+    "round": 10,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:10:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-22T19:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:10:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-05-22T20:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:10:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-22T23:00:00Z",
+        "status": "finished",
+        "type": "race"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:10:race2",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-24T01:00:00Z",
+        "status": "finished",
+        "type": "race"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:10:race3",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-24T14:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-22",
+    "status": "finished"
+  },
+  {
+    "circuit": "Nashville Superspeedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-05-29",
+    "extra": {
+      "date_scheduled": "2026-05-29T20:00:00",
+      "laps": 150,
+      "playoff_round": 0,
+      "source_race_id": 5678
+    },
+    "key": "nascar-truck:2026:11",
+    "name": "Allegiance 200",
+    "round": 11,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:11:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-05-29T20:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:11:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-05-29T21:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:11:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-05-30T00:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-05-29",
+    "status": "finished"
+  },
+  {
+    "circuit": "Michigan International Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-06-06",
+    "extra": {
+      "date_scheduled": "2026-06-06T13:30:00",
+      "laps": 125,
+      "playoff_round": 0,
+      "source_race_id": 5679
+    },
+    "key": "nascar-truck:2026:12",
+    "name": "DQS Solutions & Staffing 250 powered by Precision Vehicle Logistics",
+    "round": 12,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:12:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-06-06T13:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:12:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-06-06T14:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:12:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-06T17:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-06",
+    "status": "finished"
+  },
+  {
+    "circuit": "San Diego Street Course",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-06-19",
+    "extra": {
+      "date_scheduled": "2026-06-19T19:00:00",
+      "laps": 50,
+      "playoff_round": 0,
+      "source_race_id": 5680
+    },
+    "key": "nascar-truck:2026:13",
+    "name": "Navy 250",
+    "round": 13,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:13:practice1",
+        "name": "Practice 1",
+        "number": null,
+        "start_utc": "2026-06-19T16:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:13:practice2",
+        "name": "Practice 2",
+        "number": null,
+        "start_utc": "2026-06-19T17:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:13:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-06-19T18:00:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:13:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-06-19T23:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-06-19",
+    "status": "finished"
+  },
+  {
+    "circuit": "Lime Rock Park",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-07-11",
+    "extra": {
+      "date_scheduled": "2026-07-11T13:00:00",
+      "laps": 100,
+      "playoff_round": 0,
+      "source_race_id": 5681
+    },
+    "key": "nascar-truck:2026:14",
+    "name": "Liuna 150 at Lime Rock Park",
+    "round": 14,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:14:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-07-11T13:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:14:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-07-11T14:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:14:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-07-11T17:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-07-11",
+    "status": "finished"
+  },
+  {
+    "circuit": "North Wilkesboro Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-07-18",
+    "extra": {
+      "date_scheduled": "2026-07-18T12:30:00",
+      "laps": 250,
+      "playoff_round": 0,
+      "source_race_id": 5676
+    },
+    "key": "nascar-truck:2026:15",
+    "name": "FaithFest 250 presented by Mercer Transportation",
+    "round": 15,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:15:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-07-17T18:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:15:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-07-17T19:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:15:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-07-18T16:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-07-17",
+    "status": "finished"
+  },
+  {
+    "circuit": "Lucas Oil Indianapolis Raceway Park",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-07-24",
+    "extra": {
+      "date_scheduled": "2026-07-24T20:00:00",
+      "laps": 200,
+      "playoff_round": 0,
+      "source_race_id": 5682
+    },
+    "key": "nascar-truck:2026:16",
+    "name": "TSport 200 presented by Warn Industries",
+    "round": 16,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:16:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-07-24T19:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:16:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-07-24T20:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:16:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-07-25T00:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-07-24",
+    "status": "finished"
+  },
+  {
+    "circuit": "Richmond Raceway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-08-14",
+    "extra": {
+      "date_scheduled": "2026-08-14T19:30:00",
+      "laps": 250,
+      "playoff_round": 0,
+      "source_race_id": 5684
+    },
+    "key": "nascar-truck:2026:17",
+    "name": "Black's Tire 250 presented by BTS Rewards",
+    "round": 17,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:17:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-08-14T17:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:17:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-08-14T18:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:17:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-08-15T16:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-08-14",
+    "status": "finished"
+  },
+  {
+    "circuit": "New Hampshire Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-08-22",
+    "extra": {
+      "date_scheduled": "2026-08-22T13:30:00",
+      "laps": 175,
+      "playoff_round": 0,
+      "source_race_id": 5687
+    },
+    "key": "nascar-truck:2026:18",
+    "name": "Team EJP 175",
+    "round": 18,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:18:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-08-21T20:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:18:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-08-21T21:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:18:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-08-22T17:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-08-21",
+    "status": "finished"
+  },
+  {
+    "circuit": "Bristol Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-09-17",
+    "extra": {
+      "date_scheduled": "2026-09-17T20:00:00",
+      "laps": 250,
+      "playoff_round": 1,
+      "source_race_id": 5686
+    },
+    "key": "nascar-truck:2026:19",
+    "name": "UNOH 250 presented by Ohio Logistics",
+    "round": 19,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:19:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-09-17T19:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:19:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-09-17T20:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:19:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-09-18T00:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-09-17",
+    "status": "finished"
+  },
+  {
+    "circuit": "Kansas Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-09-26",
+    "extra": {
+      "date_scheduled": "2026-09-26T13:00:00",
+      "laps": 134,
+      "playoff_round": 1,
+      "source_race_id": 5675
+    },
+    "key": "nascar-truck:2026:20",
+    "name": "Race to Stop Suicide 200",
+    "round": 20,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:20:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-09-25T21:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:20:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-09-25T22:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:20:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-09-26T17:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-09-25",
+    "status": "finished"
+  },
+  {
+    "circuit": "Charlotte Motor Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-10-09",
+    "extra": {
+      "date_scheduled": "2026-10-09T17:00:00",
+      "laps": 134,
+      "playoff_round": 1,
+      "source_race_id": 5688
+    },
+    "key": "nascar-truck:2026:21",
+    "name": "Ecosave 200",
+    "round": 21,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:21:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-10-09T17:00:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:21:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-10-09T18:05:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:21:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-09T21:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-09",
+    "status": "finished"
+  },
+  {
+    "circuit": "Phoenix Raceway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-10-16",
+    "extra": {
+      "date_scheduled": "2026-10-16T19:30:00",
+      "laps": 150,
+      "playoff_round": 1,
+      "source_race_id": 5691
+    },
+    "key": "nascar-truck:2026:22",
+    "name": "Zero Carbon Bioethanol 150 Powered by POET ",
+    "round": 22,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:22:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-10-16T19:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:22:qualifying1",
+        "name": "Qualifying",
+        "number": null,
+        "start_utc": "2026-10-16T20:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:22:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-16T23:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-16",
+    "status": "finished"
+  },
+  {
+    "circuit": "Talladega Superspeedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-10-23",
+    "extra": {
+      "date_scheduled": "2026-10-23T16:00:00",
+      "laps": 85,
+      "playoff_round": 1,
+      "source_race_id": 5689
+    },
+    "key": "nascar-truck:2026:23",
+    "name": "Love's RV Stop 225",
+    "round": 23,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:23:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-10-23T16:30:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:23:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-23T20:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-23",
+    "status": "finished"
+  },
+  {
+    "circuit": "Martinsville Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-10-30",
+    "extra": {
+      "date_scheduled": "2026-10-30T18:00:00",
+      "laps": 200,
+      "playoff_round": 1,
+      "source_race_id": 5671
+    },
+    "key": "nascar-truck:2026:24",
+    "name": "Black's Tire 200 presented by Down East Heating & Air Conditioning",
+    "round": 24,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:24:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-10-30T16:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:24:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-10-30T17:35:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:24:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-10-30T22:00:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-10-30",
+    "status": "finished"
+  },
+  {
+    "circuit": "Homestead-Miami Speedway",
+    "country": "United States",
+    "counts_for_championship": true,
+    "end_date": "2026-11-06",
+    "extra": {
+      "date_scheduled": "2026-11-06T19:30:00",
+      "laps": 134,
+      "playoff_round": 1,
+      "source_race_id": 5670
+    },
+    "key": "nascar-truck:2026:25",
+    "name": "NASCAR CRAFTSMAN Truck Series Championship Race",
+    "round": 25,
+    "season": "2026",
+    "series": "nascar-truck",
+    "sessions": [
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:25:practice1",
+        "name": "Practice",
+        "number": null,
+        "start_utc": "2026-11-05T23:30:00Z",
+        "status": "finished",
+        "type": "practice"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:25:qualifying1",
+        "name": "Qualifying (Impound)",
+        "number": null,
+        "start_utc": "2026-11-06T19:30:00Z",
+        "status": "finished",
+        "type": "qualifying"
+      },
+      {
+        "extra": {},
+        "key": "nascar-truck:2026:25:race1",
+        "name": "Race",
+        "number": null,
+        "start_utc": "2026-11-07T00:30:00Z",
+        "status": "finished",
+        "type": "race"
+      }
+    ],
+    "start_date": "2026-11-05",
+    "status": "finished"
+  }
+]
