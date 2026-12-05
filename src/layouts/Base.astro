@@ -25,6 +25,7 @@ const path = Astro.url.pathname;
     <header class="top">
       <a class="mark" href={`${base}${lang}/`} aria-label="Outlap">outlap</a>
       <nav>
+        <a href={`${base}${lang}/agenda/`} aria-current={path.includes("/agenda/") ? "page" : undefined}>Agenda</a>
         <a href={`${base}${lang}/categorias/`} aria-current={path.includes("/categorias/") ? "page" : undefined}>{t.categories}</a>
         <a href={alt} hreflang={other} lang={other}>{t.language}</a>
       </nav>

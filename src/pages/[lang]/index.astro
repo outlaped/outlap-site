@@ -1,145 +1,228 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { LANGS, T, type Lang, sessionLabel } from "../../lib/i18n";
+import { H } from "../../lib/strings";
 import { allSeries } from "../../lib/data";
+import { highlight, summaries } from "../../lib/insights";
 
 export function getStaticPaths() {
   return LANGS.map((lang) => ({ params: { lang } }));
 }
 const lang = Astro.params.lang as Lang;
 const t = T[lang];
+const h = H[lang];
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const hl = highlight();
+const sums = summaries();
+const fights = sums.filter((s) => s.state === "running" && (s.stillPossible?.length ?? 0) > 1);
+const champions = sums.filter((s) => s.champion);
 const series = Object.fromEntries(allSeries().map((s) => [s.id, { name: s.name, short: s.short }]));
 const labels = Object.fromEntries(
   ["practice", "practice_ranked", "qualifying", "sprint_qualifying", "sprint", "warmup", "race", "other"].map((k) => [k, sessionLabel(k, null, lang)]),
 );
-const cfg = { series, labels, t: { today: t.today, tomorrow: t.tomorrow, now: t.now, cancelled: t.cancelled, postponed: t.postponed } };
+const cfg = {
+  series, labels,
+  t: { today: t.today, tomorrow: t.tomorrow, now: t.now, cancelled: t.cancelled, conflictWith: h.conflictWith, days: [h.days(1), h.days(2)], live: h.live, starts: h.starts, in: h.in },
+};
+const fmtPts = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(1));
+const stateLine = (s: (typeof sums)[number]) =>
+  s.state === "running" ? h.stateRunning(s.doneRounds, s.totalRounds)
+  : s.state === "finished" ? h.stateFinished : s.state === "upcoming" ? h.stateUpcoming : h.stateEmpty;
 ---
 <Base lang={lang} alt={`${base}${lang === "pt" ? "en" : "pt"}/`}>
-  <section class="hero">
-    <h1>{t.nextDays}</h1>
-    <p class="muted" id="tz">{t.yourTime}</p>
+  <h1 class="sr">{h.homeTitle}</h1>
+
+  <!-- B: destaque da semana -->
+  <section class={`hero ${hl.kind}`}>
+    {hl.seriesName && <p class="hero-series"><a href={`${base}${lang}/${hl.series}/`}>{hl.seriesName}</a></p>}
+    <p class="hero-title">{hl.title[lang]}</p>
+    <p class="hero-detail">{hl.detail[lang]}</p>
+    {hl.startUtc && (
+      <p class="hero-when">
+        <time data-utc={hl.startUtc}>{hl.startUtc}</time>
+        <span class="countdown" data-until={hl.startUtc}></span>
+      </p>
+    )}
+    {hl.kind === "offseason" && champions.length > 0 && (
+      <ul class="champs">
+        {champions.map((s) => <li><span class="muted">{s.info.name}</span> {s.champion!.name}</li>)}
+      </ul>
+    )}
   </section>
 
-  <div id="agenda" aria-live="polite"></div>
+  <!-- Agenda compacta -->
+  <section class="block week">
+    <div class="block-head">
+      <h2>{h.thisWeek}</h2>
+      <a href={`${base}${lang}/agenda/`}>{h.fullAgenda}</a>
+    </div>
+    <ol id="week" class="week-list"></ol>
+    <p id="week-empty" class="muted" hidden>{h.nothingWeek}</p>
+  </section>
 
-  <div id="empty" class="empty" hidden>
-    <p>{t.noSessions}</p>
-    <p class="muted">{t.noSessionsHint}</p>
-    <a class="button" href={`${base}${lang}/categorias/`}>{t.chooseCategories}</a>
-  </div>
+  <!-- Conflitos (aparece só quando há) -->
+  <section class="block" id="conflicts-block" hidden>
+    <h2>{h.conflicts}</h2>
+    <p class="muted small">{h.conflictsHint}</p>
+    <ul id="conflicts" class="conflicts"></ul>
+  </section>
 
-  <section class="series-list">
-    <h2>{t.calendar}</h2>
-    <ul>
-      {allSeries().map((s) => <li><a href={`${base}${lang}/${s.id}/`}>{s.name}</a></li>)}
+  {fights.length > 0 && (
+    <section class="block">
+      <h2>{h.titleFights}</h2>
+      <ul class="fights">
+        {fights.map((s) => (
+          <li>
+            <a href={`${base}${lang}/${s.info.id}/`}>{s.info.name}</a>
+            <span>{s.stillPossible!.map((r) => r.name).join(", ")}</span>
+            <span class="muted">{fmtPts(s.leader!.points - s.runnerUp!.points)} pts {h.gap} · {s.pointsLeft} {h.pointsLeft}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <!-- A: grade de categorias -->
+  <section class="block">
+    <h2>{h.series}</h2>
+    <p class="muted small">{h.seriesHint} <a href={`${base}${lang}/categorias/`}>{t.categories}</a>.</p>
+    <ul class="cards" id="cards">
+      {sums.map((s) => (
+        <li class={`card ${s.state}`} data-series={s.info.id}>
+          <a href={`${base}${lang}/${s.info.id}/`}>
+            <span class="c-name">{s.info.name}</span>
+            <span class="c-state">{stateLine(s)}</span>
+            {s.next && (
+              <span class="c-next">
+                <span class="muted">{h.next}</span> {s.next.event.name}
+                <time data-utc={s.next.mainUtc ?? s.next.firstUtc} data-fmt="day"></time>
+              </span>
+            )}
+            {s.champion ? (
+              <span class="c-who"><span class="muted">{h.champion}</span> {s.champion.name}{s.clinched && <span class="muted"> ({h.clinched})</span>}</span>
+            ) : s.leader && !(s.info.family === "nascar" && s.state === "finished") ? (
+              <span class="c-who"><span class="muted">{h.leader}</span> {s.leader.name} · {fmtPts(s.leader.points)} pts
+                {s.standingsSource === "calculated" && <span class="muted"> ({h.calculated})</span>}</span>
+            ) : s.info.coverage === "calendar" ? (
+              <span class="c-who muted">{h.onlyCalendarCard}</span>
+            ) : null}
+          </a>
+        </li>
+      ))}
     </ul>
   </section>
 
   <script is:inline define:vars={{ cfg, base }}>
     (function () {
       var DUR = { practice: 60, practice_ranked: 60, qualifying: 60, sprint_qualifying: 45, sprint: 45, warmup: 15, race: 120, other: 60 };
+      var MAIN = { race: 1, sprint: 1, qualifying: 1, sprint_qualifying: 1 };
+      var lang = document.body.dataset.lang;
       var follow = null;
       try { follow = JSON.parse(localStorage.getItem("outlap.follow") || "null"); } catch (e) {}
-      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-      document.getElementById("tz").textContent += " (" + tz.replace(/_/g, " ") + ")";
-
-      fetch(base + "agenda.json").then(function (r) { return r.json(); }).then(render);
-
-      function dayKey(d) { return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
       function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+      function fmt(d, o) { return window.outlapFmt ? window.outlapFmt(d, o) : d.toISOString(); }
 
-      function render(rows) {
-        var now = new Date();
-        var start = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-        var end = new Date(start.getTime() + 7 * 864e5);
-        var days = [];
-        var byDay = {};
-        rows.forEach(function (r) {
-          if (follow && follow.indexOf(r.s) === -1) return;
-          var d = new Date(r.u);
-          if (d < start || d >= end) return;
-          var k = dayKey(d);
-          if (!byDay[k]) { byDay[k] = []; days.push({ k: k, d: d }); }
-          byDay[k].push(r);
+      // Categorias seguidas primeiro.
+      if (follow) {
+        var cards = document.getElementById("cards");
+        Array.prototype.slice.call(cards.children)
+          .sort(function (a, b) { return (follow.indexOf(b.dataset.series) !== -1) - (follow.indexOf(a.dataset.series) !== -1); })
+          .forEach(function (c) { cards.appendChild(c); });
+      }
+
+      // Contagem regressiva do destaque.
+      document.querySelectorAll(".countdown").forEach(function (c) {
+        var ms = new Date(c.dataset.until) - new Date();
+        if (ms <= 0) { c.textContent = cfg.t.live; c.classList.add("live"); return; }
+        var hrs = Math.floor(ms / 36e5), d = Math.floor(hrs / 24);
+        c.textContent = (lang === "pt" ? "em " : "in ") + (d >= 1 ? d + (lang === "pt" ? (d === 1 ? " dia" : " dias") : (d === 1 ? " day" : " days")) : hrs + " h");
+      });
+
+      fetch(base + "agenda.json").then(function (r) { return r.json(); }).then(function (rows) {
+        var now = new Date(), end = new Date(now.getTime() + 7 * 864e5);
+        var week = rows.filter(function (r) {
+          if (follow && follow.indexOf(r.s) === -1) return false;
+          var s = new Date(r.u), e = new Date(s.getTime() + (DUR[r.t] || 60) * 6e4);
+          return e > now && s < end && r.st !== "cancelled";
         });
-        var root = document.getElementById("agenda");
-        if (!days.length) { document.getElementById("empty").hidden = false; return; }
-        var todayK = dayKey(now), tomorrowK = dayKey(new Date(start.getTime() + 864e5));
-        days.forEach(function (day) {
-          var sec = el("section", "day");
-          var head = el("h2", "day-head");
-          var rel = day.k === todayK ? cfg.t.today : day.k === tomorrowK ? cfg.t.tomorrow : null;
-          head.appendChild(el("span", "day-name", rel || window.outlapFmt(day.d, { weekday: "long" })));
-          head.appendChild(el("span", "day-date", window.outlapFmt(day.d, { day: "numeric", month: "short" })));
-          sec.appendChild(head);
-          var list = el("ol", "sessions");
-          var lineDone = day.k !== todayK;
-          byDay[day.k].forEach(function (r) {
-            var s = new Date(r.u), e = new Date(s.getTime() + (DUR[r.t] || 60) * 6e4);
-            var past = e < now, live = s <= now && now < e;
-            if (!lineDone && !past) { list.appendChild(nowLine()); lineDone = true; }
-            var li = el("li", "session" + (past ? " past" : "") + (live ? " live" : ""));
-            var time = el("time", "when", window.outlapFmt(s, { hour: "2-digit", minute: "2-digit" }));
-            time.setAttribute("datetime", r.u);
-            li.appendChild(time);
-            var info = cfg.series[r.s] || { short: r.s, name: r.s };
-            var code = el("a", "code", info.short);
-            code.href = base + document.body.dataset.lang + "/" + r.s + "/";
-            code.title = info.name;
-            li.appendChild(code);
-            var what = el("div", "what");
-            what.appendChild(el("span", "sname", (cfg.labels[r.t] || r.t) + (r.n ? " " + r.n : "")));
-            what.appendChild(el("span", "ename", r.e));
-            li.appendChild(what);
-            if (live) li.appendChild(el("span", "tag now", cfg.t.now));
-            else if (r.st === "cancelled" || r.st === "postponed") li.appendChild(el("span", "tag cancelled", cfg.t[r.st]));
-            list.appendChild(li);
+        // Lista compacta: só sessões principais, até 6.
+        var main = week.filter(function (r) { return MAIN[r.t]; }).slice(0, 6);
+        var ol = document.getElementById("week");
+        if (!main.length) document.getElementById("week-empty").hidden = false;
+        main.forEach(function (r) {
+          var s = new Date(r.u);
+          var li = el("li");
+          var t = el("time", "w-when", fmt(s, { weekday: "short", hour: "2-digit", minute: "2-digit" }));
+          t.setAttribute("datetime", r.u);
+          li.appendChild(t);
+          var a = el("a", "w-code", (cfg.series[r.s] || {}).short || r.s); a.href = base + lang + "/" + r.s + "/";
+          li.appendChild(a);
+          li.appendChild(el("span", "w-what", (cfg.labels[r.t] || r.t) + ", " + r.e));
+          ol.appendChild(li);
+        });
+        // Conflitos: sessões principais de séries diferentes que se sobrepõem.
+        var found = [];
+        for (var i = 0; i < week.length; i++) {
+          var a1 = week[i]; if (!MAIN[a1.t]) continue;
+          var s1 = new Date(a1.u), e1 = new Date(s1.getTime() + (DUR[a1.t] || 60) * 6e4);
+          for (var j = i + 1; j < week.length; j++) {
+            var b1 = week[j]; if (!MAIN[b1.t] || b1.s === a1.s) continue;
+            var s2 = new Date(b1.u); if (s2 >= e1) break;
+            found.push([a1, b1]);
+          }
+        }
+        if (found.length) {
+          document.getElementById("conflicts-block").hidden = false;
+          var ul = document.getElementById("conflicts");
+          found.slice(0, 8).forEach(function (p) {
+            var li = el("li");
+            li.appendChild(el("time", "w-when", fmt(new Date(p[0].u), { weekday: "short", hour: "2-digit", minute: "2-digit" })));
+            li.appendChild(el("span", null, cfg.series[p[0].s].name + ": " + cfg.labels[p[0].t] + " " + cfg.t.conflictWith + " " + cfg.series[p[1].s].name + ": " + cfg.labels[p[1].t]));
+            ul.appendChild(li);
           });
-          if (!lineDone) list.appendChild(nowLine());
-          sec.appendChild(list);
-          root.appendChild(sec);
-        });
-      }
-      function nowLine() {
-        var li = el("li", "nowline");
-        li.setAttribute("aria-hidden", "true");
-        li.appendChild(el("span", null, window.outlapFmt(new Date(), { hour: "2-digit", minute: "2-digit" })));
-        return li;
-      }
+        }
+      });
     })();
   </script>
 </Base>
 
 <style>
-  .hero { padding: 2.5rem 0 1.5rem; }
-  .hero p { margin: 0.5rem 0 0; }
-  :global(.day) { display: grid; grid-template-columns: 9rem 1fr; gap: 0 1.5rem; padding: 1.25rem 0; border-top: 1px solid var(--line); }
-  :global(.day-head) { display: flex; flex-direction: column; font-size: 1.6rem; text-transform: capitalize; }
-  :global(.day-date) { font-size: 1rem; font-stretch: 100%; font-weight: 400; color: var(--dust); margin-top: 0.3rem; text-transform: none; }
-  :global(.sessions) { list-style: none; margin: 0; padding: 0; }
-  :global(.session) { display: grid; grid-template-columns: 4.6rem 3.4rem 1fr auto; align-items: baseline; gap: 0.75rem; padding: 0.55rem 0; }
-  :global(.session + .session) { border-top: 1px solid var(--line); }
-  :global(.when) { font-stretch: 70%; font-weight: 700; font-size: 1.5rem; line-height: 1; }
-  :global(.code) { font-weight: 700; font-size: 0.8rem; text-decoration: none; color: var(--kerb-text); }
-  :global(.what) { display: flex; flex-direction: column; min-width: 0; }
-  :global(.sname) { font-weight: 600; }
-  :global(.ename) { color: var(--dust); font-size: 0.9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  :global(.session.past) { opacity: 0.5; }
-  :global(.session.live .when) { color: var(--signal); }
-  :global(.nowline) { display: flex; align-items: center; gap: 0.6rem; color: var(--signal); font-size: 0.8rem; font-weight: 700; margin: 0.2rem 0; }
-  :global(.nowline::after) { content: ""; flex: 1; height: 2px; background: var(--signal); }
-  .empty { padding: 2rem 0; border-top: 1px solid var(--line); }
-  .empty p { margin: 0 0 0.4rem; }
-  :global(.button) { display: inline-block; margin-top: 0.75rem; padding: 0.55rem 1rem; border-radius: 6px; background: var(--kerb); color: #fff; text-decoration: none; font-weight: 600; }
-  .series-list { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
-  .series-list ul { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 0.5rem 1.5rem; }
-  .series-list a { text-decoration: none; }
-  .series-list a:hover { color: var(--kerb-text); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .hero { padding: 3rem 0 2.5rem; }
+  .hero-series { margin: 0 0 0.6rem; font-weight: 600; }
+  .hero-series a { color: var(--kerb-text); text-decoration: none; }
+  .hero-title { margin: 0; font-stretch: 62%; font-weight: 800; font-size: clamp(3rem, 11vw, 7rem); line-height: 0.92; letter-spacing: -0.015em; max-width: 14ch; }
+  .hero-detail { margin: 1rem 0 0; font-size: 1.2rem; max-width: 46ch; }
+  .hero-when { margin: 0.8rem 0 0; color: var(--dust); display: flex; gap: 0.75rem; flex-wrap: wrap; }
+  .countdown { color: var(--chalk); font-weight: 600; text-transform: none; }
+  .countdown.live { color: var(--signal); }
+  .champs { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 0.3rem; }
+  .champs .muted { display: inline-block; min-width: 11rem; }
+  .block { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+  .block-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .block-head a { color: var(--dust); font-size: 0.9rem; }
+  .small { font-size: 0.85rem; }
+  .block > p { margin: 0.4rem 0 0; }
+  :global(.week-list), .conflicts, .fights { list-style: none; padding: 0; margin: 1rem 0 0; }
+  :global(.week-list li), :global(.conflicts li) { display: grid; grid-template-columns: 8.5rem 3rem 1fr; gap: 0.75rem; align-items: baseline; padding: 0.45rem 0; border-bottom: 1px solid var(--line); }
+  :global(.conflicts li) { grid-template-columns: 8.5rem 1fr; }
+  :global(.w-when) { font-stretch: 70%; font-weight: 700; font-size: 1.2rem; text-transform: capitalize; }
+  :global(.w-code) { font-weight: 700; font-size: 0.8rem; color: var(--kerb-text); text-decoration: none; }
+  :global(.w-what) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .fights li { display: grid; gap: 0.15rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+  .fights a { font-weight: 600; }
+  .cards { list-style: none; padding: 0; margin: 1.1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0.75rem; }
+  .card a { display: grid; gap: 0.35rem; height: 100%; padding: 1rem 1.1rem 1.1rem; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; }
+  .card a:hover { border-color: var(--kerb); }
+  .card.running a { border-top: 3px solid var(--kerb); }
+  .c-name { font-stretch: 70%; font-weight: 700; font-size: 1.45rem; line-height: 1.05; }
+  .c-state { color: var(--dust); font-size: 0.85rem; }
+  .c-next, .c-who { font-size: 0.92rem; }
+  .c-next time { color: var(--dust); margin-left: 0.3rem; }
+  .card.finished .c-name { color: var(--dust); }
   @media (max-width: 40rem) {
-    :global(.day) { grid-template-columns: 1fr; }
-    :global(.day-head) { flex-direction: row; align-items: baseline; gap: 0.6rem; margin-bottom: 0.4rem; }
-    :global(.session) { grid-template-columns: 4rem 2.8rem 1fr; }
-    :global(.session .tag) { grid-column: 3; justify-self: start; }
+    .hero { padding-top: 2rem; }
+    :global(.week-list li) { grid-template-columns: 6.8rem 2.6rem 1fr; }
+    :global(.conflicts li) { grid-template-columns: 1fr; gap: 0.1rem; }
   }
 </style>

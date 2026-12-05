@@ -1,0 +1,70 @@
+---
+import Base from "../../../../layouts/Base.astro";
+import { LANGS, T, type Lang } from "../../../../lib/i18n";
+import { H } from "../../../../lib/strings";
+import { allSeries, calendar, competitors, currentSeason, results, standings } from "../../../../lib/data";
+
+// Uma página por pessoa, juntando todas as séries em que ela aparece (identidade única).
+export function getStaticPaths() {
+  const people = new Map<string, { name: string; series: Set<string> }>();
+  for (const s of allSeries()) {
+    if (s.coverage !== "full") continue;
+    for (const c of Object.values(competitors(s.id, currentSeason(s)))) {
+      const p = people.get(c.id) ?? { name: c.name, series: new Set() };
+      p.series.add(s.id);
+      people.set(c.id, p);
+    }
+  }
+  return LANGS.flatMap((lang) =>
+    [...people].map(([id, p]) => ({ params: { lang, driver: id.replace(/^person:/, "") }, props: { id, name: p.name, series: [...p.series] } })),
+  );
+}
+const { id, name, series } = Astro.props;
+const lang = Astro.params.lang as Lang;
+const t = T[lang];
+const h = H[lang];
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const info = Object.fromEntries(allSeries().map((s) => [s.id, s]));
+const fmtPts = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(1));
+
+const blocks = series.map((sid: string) => {
+  const s = info[sid];
+  const season = currentSeason(s);
+  const st = standings(sid, season).find((x) => x.kind === "drivers")?.rows.find((r) => r.competitor === id);
+  const evs = calendar(sid, season);
+  const res = results(sid, season);
+  const races = evs.flatMap((e) => e.sessions.filter((x) => x.type === "race" && res[x.key]).map((x) => ({ e, row: res[x.key].rows.find((r) => r.competitors.includes(id)) })))
+    .filter((x) => x.row).slice(-5).reverse();
+  return { s, season, st, races };
+});
+---
+<Base lang={lang} title={name} alt={`${base}${lang === "pt" ? "en" : "pt"}/pilotos/${id.replace(/^person:/, "")}/`}>
+  <section class="hero">
+    <h1>{name}</h1>
+  </section>
+  {blocks.map((b) => (
+    <section class="block">
+      <h2><a href={`${base}${lang}/${b.s.id}/`}>{b.s.name}</a></h2>
+      <p class="muted">{h.driverSeasons} {b.season}{b.st && <> · {h.position} {b.st.position} · {fmtPts(b.st.points)} pts{b.st.team && <> · {b.st.team}</>}</>}</p>
+      {b.races.length > 0 && (
+        <>
+          <h3>{h.lastResults}</h3>
+          <ol class="races">
+            {b.races.map((r) => <li><span class="p">{r.row!.position_text}</span><span>{r.e.name}</span><span class="muted">{fmtPts(r.row!.points)} pts</span></li>)}
+          </ol>
+        </>
+      )}
+    </section>
+  ))}
+</Base>
+
+<style>
+  .hero { padding: 2.5rem 0 0.5rem; }
+  .block { margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+  .block h2 a { text-decoration: none; }
+  .block p { margin: 0.4rem 0 1rem; }
+  h3 { margin-top: 1rem; }
+  .races { list-style: none; padding: 0; margin: 0.6rem 0 0; }
+  .races li { display: grid; grid-template-columns: 3rem 1fr auto; gap: 0.75rem; align-items: baseline; padding: 0.45rem 0; border-bottom: 1px solid var(--line); }
+  .p { font-stretch: 70%; font-weight: 700; font-size: 1.2rem; }
+</style>

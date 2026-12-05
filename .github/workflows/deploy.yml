@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]   # inclui as publicações de dados feitas pelo outlap-engine
   workflow_dispatch:
+  schedule:
+    # Reconstrução diária: o destaque da semana e a situação das temporadas dependem da data,
+    # não só dos dados. Roda depois da coleta das 06:17 UTC.
+    - cron: "47 6 * * *"
 
 permissions:
   contents: read
