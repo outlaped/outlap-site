@@ -1386,7 +1386,7 @@
         "name": "Qualifying",
         "number": null,
         "start_utc": "2026-12-05T14:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "qualifying"
       },
       {
