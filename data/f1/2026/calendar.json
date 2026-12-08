@@ -1359,7 +1359,7 @@
         "name": "Practice 1",
         "number": 1,
         "start_utc": "2026-12-04T09:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1368,7 +1368,7 @@
         "name": "Practice 2",
         "number": 2,
         "start_utc": "2026-12-04T13:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1377,7 +1377,7 @@
         "name": "Practice 3",
         "number": 3,
         "start_utc": "2026-12-05T10:30:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "practice"
       },
       {
@@ -1395,11 +1395,11 @@
         "name": "Race",
         "number": null,
         "start_utc": "2026-12-06T13:00:00Z",
-        "status": "scheduled",
+        "status": "finished",
         "type": "race"
       }
     ],
     "start_date": "2026-12-04",
-    "status": "scheduled"
+    "status": "finished"
   }
 ]

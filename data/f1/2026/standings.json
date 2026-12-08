@@ -6,7 +6,7 @@
       {
         "competitor": "person:andrea-kimi-antonelli",
         "name": "Andrea Kimi Antonelli",
-        "points": 427.0,
+        "points": 442.0,
         "position": 1,
         "team": "Mercedes",
         "wins": 10
@@ -14,39 +14,39 @@
       {
         "competitor": "person:max-verstappen",
         "name": "Max Verstappen",
-        "points": 316.0,
+        "points": 341.0,
         "position": 2,
         "team": "Red Bull",
-        "wins": 4
+        "wins": 5
       },
       {
         "competitor": "person:george-russell",
         "name": "George Russell",
-        "points": 282.0,
+        "points": 294.0,
         "position": 3,
         "team": "Mercedes",
         "wins": 3
       },
       {
-        "competitor": "person:lewis-hamilton",
-        "name": "Lewis Hamilton",
-        "points": 275.0,
-        "position": 4,
-        "team": "Ferrari",
-        "wins": 1
-      },
-      {
         "competitor": "person:lando-norris",
         "name": "Lando Norris",
-        "points": 274.0,
-        "position": 5,
+        "points": 284.0,
+        "position": 4,
         "team": "McLaren",
         "wins": 3
       },
       {
+        "competitor": "person:lewis-hamilton",
+        "name": "Lewis Hamilton",
+        "points": 283.0,
+        "position": 5,
+        "team": "Ferrari",
+        "wins": 1
+      },
+      {
         "competitor": "person:charles-leclerc",
         "name": "Charles Leclerc",
-        "points": 256.0,
+        "points": 262.0,
         "position": 6,
         "team": "Ferrari",
         "wins": 1
@@ -54,7 +54,7 @@
       {
         "competitor": "person:oscar-piastri",
         "name": "Oscar Piastri",
-        "points": 182.0,
+        "points": 200.0,
         "position": 7,
         "team": "McLaren",
         "wins": 0
@@ -62,7 +62,7 @@
       {
         "competitor": "person:isack-hadjar",
         "name": "Isack Hadjar",
-        "points": 126.0,
+        "points": 130.0,
         "position": 8,
         "team": "Red Bull",
         "wins": 0
@@ -78,7 +78,7 @@
       {
         "competitor": "person:pierre-gasly",
         "name": "Pierre Gasly",
-        "points": 52.0,
+        "points": 54.0,
         "position": 10,
         "team": "Alpine F1 Team",
         "wins": 0
@@ -102,7 +102,7 @@
       {
         "competitor": "person:oliver-bearman",
         "name": "Oliver Bearman",
-        "points": 23.0,
+        "points": 24.0,
         "position": 13,
         "team": "Haas F1 Team",
         "wins": 0
@@ -215,7 +215,7 @@
       {
         "competitor": "team:mercedes",
         "name": "Mercedes",
-        "points": 709.0,
+        "points": 736.0,
         "position": 1,
         "team": null,
         "wins": 13
@@ -223,7 +223,7 @@
       {
         "competitor": "team:ferrari",
         "name": "Ferrari",
-        "points": 531.0,
+        "points": 545.0,
         "position": 2,
         "team": null,
         "wins": 2
@@ -231,15 +231,15 @@
       {
         "competitor": "team:red-bull",
         "name": "Red Bull",
-        "points": 456.0,
+        "points": 485.0,
         "position": 3,
         "team": null,
-        "wins": 4
+        "wins": 5
       },
       {
         "competitor": "team:mclaren",
         "name": "McLaren",
-        "points": 456.0,
+        "points": 484.0,
         "position": 4,
         "team": null,
         "wins": 3
@@ -255,7 +255,7 @@
       {
         "competitor": "team:alpine-f1-team",
         "name": "Alpine F1 Team",
-        "points": 87.0,
+        "points": 89.0,
         "position": 6,
         "team": null,
         "wins": 0
@@ -263,7 +263,7 @@
       {
         "competitor": "team:haas-f1-team",
         "name": "Haas F1 Team",
-        "points": 31.0,
+        "points": 32.0,
         "position": 7,
         "team": null,
         "wins": 0

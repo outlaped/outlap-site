@@ -17058,6 +17058,342 @@
       }
     ],
     "session_key": "f1:2026:23:qualifying",
+    "status": "final"
+  },
+  "f1:2026:23:race": {
+    "rows": [
+      {
+        "car_number": "3",
+        "competitors": [
+          "person:max-verstappen"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 25.0,
+        "position": 1,
+        "position_text": "1",
+        "status_text": "Finished",
+        "team": "Red Bull",
+        "time": "1:27:36.635",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "81",
+        "competitors": [
+          "person:oscar-piastri"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 18.0,
+        "position": 2,
+        "position_text": "2",
+        "status_text": "Finished",
+        "team": "McLaren",
+        "time": "+1.672",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "12",
+        "competitors": [
+          "person:andrea-kimi-antonelli"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 15.0,
+        "position": 3,
+        "position_text": "3",
+        "status_text": "Finished",
+        "team": "Mercedes",
+        "time": "+2.315",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "63",
+        "competitors": [
+          "person:george-russell"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 12.0,
+        "position": 4,
+        "position_text": "4",
+        "status_text": "Finished",
+        "team": "Mercedes",
+        "time": "+9.533",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "1",
+        "competitors": [
+          "person:lando-norris"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 10.0,
+        "position": 5,
+        "position_text": "5",
+        "status_text": "Finished",
+        "team": "McLaren",
+        "time": "+13.790",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "44",
+        "competitors": [
+          "person:lewis-hamilton"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 8.0,
+        "position": 6,
+        "position_text": "6",
+        "status_text": "Finished",
+        "team": "Ferrari",
+        "time": "+15.802",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "16",
+        "competitors": [
+          "person:charles-leclerc"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 6.0,
+        "position": 7,
+        "position_text": "7",
+        "status_text": "Finished",
+        "team": "Ferrari",
+        "time": "+17.050",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "6",
+        "competitors": [
+          "person:isack-hadjar"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 4.0,
+        "position": 8,
+        "position_text": "8",
+        "status_text": "Finished",
+        "team": "Red Bull",
+        "time": "+23.772",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "10",
+        "competitors": [
+          "person:pierre-gasly"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 2.0,
+        "position": 9,
+        "position_text": "9",
+        "status_text": "Finished",
+        "team": "Alpine F1 Team",
+        "time": "+1:14.443",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "87",
+        "competitors": [
+          "person:oliver-bearman"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 1.0,
+        "position": 10,
+        "position_text": "10",
+        "status_text": "Finished",
+        "team": "Haas F1 Team",
+        "time": "+1:23.174",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "43",
+        "competitors": [
+          "person:franco-colapinto"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 0.0,
+        "position": 11,
+        "position_text": "11",
+        "status_text": "Finished",
+        "team": "Alpine F1 Team",
+        "time": "+1:25.366",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "27",
+        "competitors": [
+          "person:nico-hulkenberg"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 0.0,
+        "position": 12,
+        "position_text": "12",
+        "status_text": "Finished",
+        "team": "Audi",
+        "time": "+1:26.310",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "30",
+        "competitors": [
+          "person:liam-lawson"
+        ],
+        "extra": {},
+        "laps": 58,
+        "points": 0.0,
+        "position": 13,
+        "position_text": "13",
+        "status_text": "Finished",
+        "team": "RB F1 Team",
+        "time": "+1:26.852",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "55",
+        "competitors": [
+          "person:carlos-sainz"
+        ],
+        "extra": {},
+        "laps": 57,
+        "points": 0.0,
+        "position": 14,
+        "position_text": "14",
+        "status_text": "Lapped",
+        "team": "Williams",
+        "time": "+25.512",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "51",
+        "competitors": [
+          "person:rafael-camara"
+        ],
+        "extra": {},
+        "laps": 57,
+        "points": 0.0,
+        "position": 15,
+        "position_text": "15",
+        "status_text": "Lapped",
+        "team": "Haas F1 Team",
+        "time": "+27.573",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "14",
+        "competitors": [
+          "person:fernando-alonso"
+        ],
+        "extra": {},
+        "laps": 57,
+        "points": 0.0,
+        "position": 16,
+        "position_text": "16",
+        "status_text": "Lapped",
+        "team": "Aston Martin",
+        "time": "+28.556",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "23",
+        "competitors": [
+          "person:alexander-albon"
+        ],
+        "extra": {},
+        "laps": 57,
+        "points": 0.0,
+        "position": 17,
+        "position_text": "17",
+        "status_text": "Lapped",
+        "team": "Williams",
+        "time": "+29.295",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "18",
+        "competitors": [
+          "person:lance-stroll"
+        ],
+        "extra": {},
+        "laps": 57,
+        "points": 0.0,
+        "position": 18,
+        "position_text": "18",
+        "status_text": "Lapped",
+        "team": "Aston Martin",
+        "time": "+47.508",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "11",
+        "competitors": [
+          "person:sergio-perez"
+        ],
+        "extra": {},
+        "laps": 56,
+        "points": 0.0,
+        "position": 19,
+        "position_text": "19",
+        "status_text": "Lapped",
+        "team": "Cadillac F1 Team",
+        "time": "+11.733",
+        "vehicle_class": null
+      },
+      {
+        "car_number": "5",
+        "competitors": [
+          "person:gabriel-bortoleto"
+        ],
+        "extra": {},
+        "laps": 36,
+        "points": 0.0,
+        "position": null,
+        "position_text": "R",
+        "status_text": "Retired",
+        "team": "Audi",
+        "time": null,
+        "vehicle_class": null
+      },
+      {
+        "car_number": "77",
+        "competitors": [
+          "person:valtteri-bottas"
+        ],
+        "extra": {},
+        "laps": 23,
+        "points": 0.0,
+        "position": null,
+        "position_text": "R",
+        "status_text": "Retired",
+        "team": "Cadillac F1 Team",
+        "time": null,
+        "vehicle_class": null
+      },
+      {
+        "car_number": "41",
+        "competitors": [
+          "person:arvid-lindblad"
+        ],
+        "extra": {},
+        "laps": 0,
+        "points": 0.0,
+        "position": null,
+        "position_text": "R",
+        "status_text": "Retired",
+        "team": "RB F1 Team",
+        "time": null,
+        "vehicle_class": null
+      }
+    ],
+    "session_key": "f1:2026:23:race",
     "status": "provisional"
   }
 }
